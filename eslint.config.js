@@ -13,7 +13,7 @@ export default defineConfig([
     extends: [ 'js/recommended' ],
     languageOptions: {
       globals: { ...globals.browser, ...globals.node },
-      parserOptions: { projectService: { allowDefaultProject: [ 'tsup.config.ts' ] } },
+      parserOptions: { projectService: { allowDefaultProject: [] } },
     },
   },
   tseslint.configs.recommended,
