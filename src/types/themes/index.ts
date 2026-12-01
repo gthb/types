@@ -6,6 +6,7 @@ export type * from './ThemeColorSlot.ts';
 export type * from './ThemeCustomColor.ts';
 export type * from './ThemeFontCollection.ts';
 export type * from './ThemeFontScheme.ts';
+export type * from './ThemeFormatScheme.ts';
 export type * from './ThemeOverride.ts';
 export type * from './ThemeSupplementalFont.ts';
 export type * from './ThemeTextFont.ts';
