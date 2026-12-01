@@ -110,8 +110,29 @@ export type Workbook = {
   /**
    * The workbook theme. Specifies the colour scheme and fonts referenced throughout the workbook in
    * order to create a consistent visual presentation.
+   *
+   * When absent, the workbook uses the preset theme that {@link Workbook.themeId} names, or the
+   * current default Office theme when there's no `themeId`.
    */
   theme?: Theme;
+  /**
+   * The key of the preset Office theme that the workbook is based on, as Excel records it in
+   * `defaultThemeVersion`. When {@link Workbook.theme} is absent, the workbook uses this preset.
+   *
+   * Excel has these known keys:
+   *
+   *  | Key      | Theme version
+   *  |----------|------------------------
+   *  | `123820` | Excel 2007
+   *  | `124226` | Excel 2010
+   *  | `153222` | Excel 2013
+   *  | `164011` | Excel 2016
+   *  | `166925` | Excel 2019 / Early 365
+   *  | `202300` | Excel 2021 / Modern 365
+   *
+   * @see {@link https://github.com/jsfkit/utils/blob/main/API.md#themes} for these themes.
+   */
+  themeId?: string;
   /**
    * Optional metadata about this workbook.
    *

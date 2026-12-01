@@ -28,7 +28,8 @@ export type Theme = {
   fontScheme: ThemeFontScheme;
   /**
    * Fill and line styles that shapes refer to by index.
-   * When absent, the format scheme of the current default Office theme is used.
+   * When absent, the format scheme of the preset theme that {@link Workbook.themeId} names is
+   * used, or that of the current default Office theme when there's no `themeId`.
    */
   formatScheme?: ThemeFormatScheme;
   /**
