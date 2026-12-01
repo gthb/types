@@ -56,6 +56,7 @@ export default defineConfig([
       'jsdoc/valid-types': 'error',
       'jsdoc/check-alignment': 'error',
       'jsdoc/no-bad-blocks': 'error',
+      'jsdoc/no-multi-asterisks': 'error',
       'jsdoc/no-blank-blocks': 'error',
       'jsdoc/no-blank-block-descriptions': 'error',
       'jsdoc/require-asterisk-prefix': 'error',

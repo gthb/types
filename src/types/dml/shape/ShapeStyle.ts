@@ -56,7 +56,7 @@ export type ShapeStyle = {
   effect?: {
     /**
      * The color to use for the placeholder color in the effect style.
-     * */
+     */
     color: Color;
     /**
      * The 0-based index of a style in the theme's effect styles.
@@ -69,7 +69,7 @@ export type ShapeStyle = {
   font?: {
     /**
      * The color of the shape's text.
-     * */
+     */
     color: Color;
     /**
      * Which of the theme's fonts the text uses: the major (headings) or minor (body) font, or none.

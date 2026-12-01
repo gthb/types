@@ -27,7 +27,7 @@ export type PivotRowColItem = {
    * Indices into each axis field's {@link PivotField.items | items} array. Entries correspond
    * positionally to the fields listed in {@link PivotTable.rowFieldIndices | rowFieldIndices} (for
    * row items) or {@link PivotTable.colFieldIndices | colFieldIndices} (for column items): entry
-   * *i* indexes into the *i*-th axis field's {@link PivotField.items | items}.
+   * _i_ indexes into the _i_-th axis field's {@link PivotField.items | items}.
    *
    * When {@link repeatedItemCount} is greater than zero, the first that many entries are omitted
    * (inherited from the previous {@link PivotRowColItem}), so the array starts at position

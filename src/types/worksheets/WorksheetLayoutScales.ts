@@ -15,7 +15,7 @@ export type WorksheetLayoutScales = {
    * @min 10
    * @max 400
    * @defaultValue 100
-   * */
+   */
   normal?: integer;
   /**
    * Zoom level for page layout view.
