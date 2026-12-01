@@ -19,7 +19,7 @@ export type WorkbookView = {
   /**
    * Index to the active sheet in this workbook view. The default value is 0 (first sheet).
    *
-   * @defaultValue 0
+   * @default 0
    */
   activeSheet?: integer;
 };

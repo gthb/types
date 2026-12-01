@@ -44,12 +44,15 @@ export default defineConfig([
     settings: {
       jsdoc: {
         mode: 'typescript',
-        tagNamePreference: { augments: 'extends' },
+        tagNamePreference: {
+          augments: 'extends',
+          defaultValue: 'default',
+        },
       },
     },
     rules: {
       'jsdoc/check-tag-names': [ 'error', {
-        definedTags: [ 'group', 'min', 'max', 'pattern', 'defaultValue' ],
+        definedTags: [ 'group', 'min', 'max', 'pattern' ],
       } ],
       'jsdoc/multiline-blocks': [ 'error', {
         noFinalLineText: true,

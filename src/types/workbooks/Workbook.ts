@@ -158,7 +158,7 @@ export type Workbook = {
        * information came directly from the metadata in the source file. Values less than `1`
        * indicate heuristic detection, with lower values representing less certainty.
        *
-       * @defaultValue 1
+       * @default 1
        */
       confidence?: number;
     };

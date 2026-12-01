@@ -28,19 +28,19 @@ export type Line = {
 
   /**
    * Line cap style determining how line endpoints are rendered.
-   * @defaultValue "flat"
+   * @default "flat"
    */
   cap?: LineCapType;
 
   /**
    * Line join style determining how line segment connections are rendered.
-   * @defaultValue "miter"
+   * @default "miter"
    */
   join?: LineJoinType;
 
   /**
    * Line alignment relative to the shape path (centered on path or inset)
-   * @defaultValue "ctr"
+   * @default "ctr"
    */
   align?: LineAlignment;
 

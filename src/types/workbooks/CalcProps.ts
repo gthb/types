@@ -34,7 +34,7 @@ export type CalcProps = {
    * - `"autoNoTable"`: recalculate automatically but exclude data tables.
    * - `"manual"`: formulas are only recalculated when explicitly triggered.
    *
-   * @defaultValue "auto"
+   * @default "auto"
    */
   calcMode?: 'auto' | 'autoNoTable' | 'manual';
   /**
@@ -47,7 +47,7 @@ export type CalcProps = {
    * Full recalculation must be suppressed when {@link CalcProps.calcMode} is `"manual"` as
    * the `calcMode` property takes precedence over this one.
    *
-   * @defaultValue false
+   * @default false
    */
   fullCalcOnLoad?: boolean;
 };

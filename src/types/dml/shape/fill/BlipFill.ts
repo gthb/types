@@ -27,7 +27,7 @@ export type BlipFill = {
    * Opacity value (0-100, where 100 is fully opaque).
    * @min 0
    * @max 100
-   * @defaultValue 0
+   * @default 0
    */
   alpha?: Percentage;
 

@@ -28,14 +28,14 @@ export type WorksheetViewFrozenPanes = {
    * Vertical position of the split between the panes. Indicates the number of columns visible in
    * the leading pane.
    *
-   * @defaultValue 0
+   * @default 0
    */
   columns?: integer;
   /**
    * Horizontal position of the split between the panes. Indicates the number of rows visible in the
    * top pane.
    *
-   * @defaultValue 0
+   * @default 0
    */
   rows?: integer;
   /**
@@ -52,7 +52,7 @@ export type WorksheetViewFrozenPanes = {
    * "End" means "right-most" in language written left-to-right, "left-most" in languages written
    * right-to-left.
    *
-   * @defaultValue "topStart"
+   * @default "topStart"
    */
   activePane?: 'topStart' | 'topEnd' | 'bottomStart' | 'bottomEnd';
 };

@@ -51,13 +51,13 @@ export type WorksheetView = {
    * and D4:G8), it would be ambiguous which range is active when cell D4 is the selected cell. This
    * property removes that ambiguity.
    *
-   * @defaultValue 0
+   * @default 0
    */
   activeRangeIndex?: integer;
   /**
    * The layout used to display the worksheet.
    *
-   * @defaultValue "normal"
+   * @default "normal"
    */
   activeLayout?: 'normal' | 'pageLayout' | 'pageBreakPreview';
   /**
