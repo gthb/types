@@ -13,16 +13,17 @@ export type ThemeFormatScheme = {
   /** Name of the format scheme. */
   name: string;
   /**
-   * Fill styles. A shape style's fill index 1 is the first of these, 2 the second, and so on.
+   * Fill styles. A shape style's fill index refers to these, unless it's marked as a background
+   * fill.
    */
   fills: Fill[];
   /**
-   * Background fill styles. A shape style's fill index 1001 is the first of these, 1002 the
-   * second, and so on.
+   * Background fill styles. A shape style's fill index refers to these when it's marked as a
+   * background fill.
    */
   backgroundFills: Fill[];
   /**
-   * Line styles. A shape style's line index 1 is the first of these, 2 the second, and so on.
+   * Line styles. A shape style's line index refers to these.
    */
   lines: Line[];
 };

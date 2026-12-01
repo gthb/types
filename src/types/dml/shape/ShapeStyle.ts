@@ -4,19 +4,19 @@ import type { FontStyleIndex } from './FontStyleIndex.ts';
 /**
  * A shape's references to the theme's formatting styles.
  *
- * A shape can take its outline, fill, effects, and text font from the theme
+ * A shape can take its outline, fill, effects, and text font from the Workbook's theme
  * ({@link Theme.formatScheme} and {@link Theme.fontScheme}) instead of defining them itself. Each
  * reference picks a style from one of the theme's style lists by index, and gives a color to use
  * wherever that style uses the placeholder color (`phClr`).
  *
  * A line, fill, or font set on the shape itself takes precedence over the style it refers to.
+ * When a reference is absent, the shape takes nothing of that kind from the theme.
  *
  * @group Drawings
  */
 export type ShapeStyle = {
   /**
    * The shape's outline, as a style from the theme's line styles (`formatScheme.lines`).
-   * The index is 1-based. An index of 0 means the shape has no outline from the theme.
    */
   line?: {
     /**
@@ -24,14 +24,13 @@ export type ShapeStyle = {
     */
     color: Color,
     /**
-     * The 1-based index of a style in the theme's line styles.
+     * The 0-based index of a style in the theme's line styles.
      */
     index: number
   },
   /**
-   * The shape's fill, as a style from the theme's fill styles (`formatScheme.fills` and
-   * `formatScheme.backgroundFills`).
-   * An index of 0 or 1000 means the shape has no fill from the theme.
+   * The shape's fill, as a style from the theme's fill styles (`formatScheme.fills`) or
+   * background fill styles (`formatScheme.backgroundFills`).
    */
   fill?: {
     /**
@@ -39,15 +38,20 @@ export type ShapeStyle = {
      */
     color: Color,
     /**
-     * The index of a fill style in the theme. Indexes 1–999 refer to the fill styles (1 is the
-     * first), and indexes from 1001 refer to the background fill styles (1001 is the first).
+     * The 0-based index of a style in the theme's fill styles, or in its background fill styles
+     * when `background` is true.
      */
-    index: number
+    index: number,
+    /**
+     * Whether the index refers to the theme's background fill styles.
+     *
+     * @default false
+     */
+    background?: boolean,
   },
   /**
    * The shape's effects (such as shadows or glows), as a style from the theme's effect styles.
-   * The index is 1-based. An index of 0 means the shape has no effects from the theme. JSF
-   * doesn't include the theme's effect styles yet.
+   * JSF doesn't include the theme's effect styles yet.
    */
   effect?: {
     /**
@@ -55,7 +59,7 @@ export type ShapeStyle = {
      * */
     color: Color,
     /**
-     * The 1-based index of a style in the theme's effect styles.
+     * The 0-based index of a style in the theme's effect styles.
      */
     index: number
   },
