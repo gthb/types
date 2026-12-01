@@ -14,7 +14,9 @@ export type PivotDataField = {
    * and aggregation function, but Excel always writes it.
    */
   name?: string;
-  /** Index into the pivot table's {@link PivotField} array (and the cache's field array). */
+  /**
+   * Index into the pivot table's {@link PivotField} array (and the cache's field array).
+   */
   fieldIndex: integer;
   /**
    * The aggregation function to apply (NB: not related to row/column subtotals configured
@@ -49,6 +51,8 @@ export type PivotDataField = {
    * @default 1048832
    */
   baseItem?: integer;
-  /** The number format code for this data field's values (e.g. `"General"`, `"#,##0"`). */
+  /**
+   * The number format code for this data field's values (e.g. `"General"`, `"#,##0"`).
+   */
   numFmt?: string;
 };

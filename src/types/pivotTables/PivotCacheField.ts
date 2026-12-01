@@ -9,7 +9,9 @@ import type { PivotCacheSharedItemsMeta } from './PivotCacheSharedItemsMeta.ts';
  * @group PivotTables
  */
 export type PivotCacheField = {
-  /** The name of the field, typically matching the column header in the source data. */
+  /**
+   * The name of the field, typically matching the column header in the source data.
+   */
   name: string;
   /**
    * The unique values found in this field's source data. Used for item indexing in pivot cache
@@ -22,9 +24,13 @@ export type PivotCacheField = {
    * preserves type/range information that would otherwise be lost.
    */
   sharedItemsMeta?: PivotCacheSharedItemsMeta;
-  /** The number format code for this field's values (e.g. `"General"`, `"#,##0"`). */
+  /**
+   * The number format code for this field's values (e.g. `"General"`, `"#,##0"`).
+   */
   numFmt?: string;
-  /** A formula for a calculated field, expressed in A1-style notation. */
+  /**
+   * A formula for a calculated field, expressed in A1-style notation.
+   */
   formula?: string;
   /**
    * Whether this field comes from the source database. When `false`, the field is a calculated
@@ -33,6 +39,8 @@ export type PivotCacheField = {
    * @default true
    */
   databaseField?: boolean;
-  /** Grouping information for this field (date ranges, numeric ranges, or discrete groups). */
+  /**
+   * Grouping information for this field (date ranges, numeric ranges, or discrete groups).
+   */
   fieldGroup?: PivotCacheFieldGroup;
 };

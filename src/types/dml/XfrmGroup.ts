@@ -8,9 +8,13 @@ import type { Xfrm } from './Xfrm.ts';
  * @group Drawings
  */
 export type XfrmGroup = Xfrm & {
-  /** Child offset - position of child elements within a group. */
+  /**
+   * Child offset - position of child elements within a group.
+   */
   chOff?: Point;
 
-  /** Child extents - size of the child coordinate system within a group. */
+  /**
+   * Child extents - size of the child coordinate system within a group.
+   */
   chExt?: Extent;
 };

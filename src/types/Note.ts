@@ -9,10 +9,16 @@ import type { CellId } from './CellId.ts';
  * @group Workbooks
  */
 export type Note = {
-  /** Cell to which the note is attached (e.g. A1, E24). */
+  /**
+   * Cell to which the note is attached (e.g. A1, E24).
+   */
   ref: CellId;
-  /** Name of the person who originally made this note. */
+  /**
+   * Name of the person who originally made this note.
+   */
   author: string;
-  /** Body text of the note. */
+  /**
+   * Body text of the note.
+   */
   text: string;
 };

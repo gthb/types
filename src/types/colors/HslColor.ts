@@ -14,8 +14,12 @@ export type HslColor = {
    * @max 360
    */
   hue: number;
-  /** Percentage. */
+  /**
+   * Percentage.
+   */
   saturation: number;
-  /** Percentage. */
+  /**
+   * Percentage.
+   */
   lightness: number;
 };

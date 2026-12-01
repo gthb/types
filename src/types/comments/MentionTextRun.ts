@@ -6,7 +6,9 @@ import type { TextRun } from './TextRun.ts';
  * @group Workbooks
  */
 export type MentionTextRun = TextRun & {
-  /** Discriminator to identify this as a mention text run. */
+  /**
+   * Discriminator to identify this as a mention text run.
+   */
   type: 'mention';
   /**
    * Unique identifier of the person being mentioned. Use this to find the person's details in a

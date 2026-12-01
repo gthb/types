@@ -17,7 +17,9 @@ export type PivotArea = {
    * @default 'normal'
    */
   type?: PivotAreaType;
-  /** The field this area applies to. See {@link PivotFieldIndex} for valid values. */
+  /**
+   * The field this area applies to. See {@link PivotFieldIndex} for valid values.
+   */
   field?: PivotFieldIndex;
   /**
    * Whether the area applies only to data cells (excluding labels).
@@ -55,7 +57,9 @@ export type PivotArea = {
    * @default true
    */
   outline?: boolean;
-  /** A cell reference offset relative to the pivot table's top-left corner. */
+  /**
+   * A cell reference offset relative to the pivot table's top-left corner.
+   */
   offset?: string;
   /**
    * Whether collapsed hierarchy levels are treated as subtotals.
@@ -63,10 +67,16 @@ export type PivotArea = {
    * @default false
    */
   collapsedLevelsAreSubtotals?: boolean;
-  /** The axis this area targets. */
+  /**
+   * The axis this area targets.
+   */
   axis?: PivotAreaAxis;
-  /** The position of the field on its axis (0-based). */
+  /**
+   * The position of the field on its axis (0-based).
+   */
   fieldPosition?: integer;
-  /** References that narrow the area to specific field items. */
+  /**
+   * References that narrow the area to specific field items.
+   */
   references?: PivotAreaReference[];
 };

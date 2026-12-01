@@ -8,9 +8,13 @@ import type { EmuValue } from './EmuValue.ts';
  * @group Drawings
  */
 export type Point = {
-  /** Horizontal position (X-axis). */
-  x: EmuValue,
+  /**
+   * Horizontal position (X-axis).
+   */
+  x: EmuValue;
 
-  /** Vertical position (Y-axis). */
-  y: EmuValue
+  /**
+   * Vertical position (Y-axis).
+   */
+  y: EmuValue;
 };

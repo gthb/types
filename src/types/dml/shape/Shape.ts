@@ -19,40 +19,64 @@ import type { BlackWhiteMode } from './BlackWhiteMode.ts';
  * @group Drawings
  */
 export type Shape = {
-  /** 2D transformation (position, rotation, scale). */
-  xfrm?: Xfrm,
+  /**
+   * 2D transformation (position, rotation, scale).
+   */
+  xfrm?: Xfrm;
 
-  /** Black-and-white rendering mode for grayscale or duotone display. */
-  bwMode?: BlackWhiteMode,
+  /**
+   * Black-and-white rendering mode for grayscale or duotone display.
+   */
+  bwMode?: BlackWhiteMode;
 
-  /** Preset shape type identifier (e.g., "rect", "ellipse", "roundRect"). */
-  preset?: string,
+  /**
+   * Preset shape type identifier (e.g., "rect", "ellipse", "roundRect").
+   */
+  preset?: string;
 
-  /** Visual style references (fill, line, effect styles from theme). */
-  style?: ShapeStyle,
+  /**
+   * Visual style references (fill, line, effect styles from theme).
+   */
+  style?: ShapeStyle;
 
-  /** Custom geometry paths defining the shape outline. */
-  paths?: Path[],
+  /**
+   * Custom geometry paths defining the shape outline.
+   */
+  paths?: Path[];
 
-  /** Text margin rectangle (inset from shape bounds for text positioning). */
-  rect?: ShapeRect,
+  /**
+   * Text margin rectangle (inset from shape bounds for text positioning).
+   */
+  rect?: ShapeRect;
 
   // XXX: define a named union type?
-  /** Adjustment handles, allowing interactive shape geometry modification. */
-  ah?: (AdjustValueHandleXY | AdjustValueHandlePolar)[],
+  /**
+   * Adjustment handles, allowing interactive shape geometry modification.
+   */
+  ah?: (AdjustValueHandleXY | AdjustValueHandlePolar)[];
 
-  /** Adjustment values (guide points that store user-adjustable parameters). */
-  av?: GuidePoint[],
+  /**
+   * Adjustment values (guide points that store user-adjustable parameters).
+   */
+  av?: GuidePoint[];
 
-  /** Shape guides (calculated points used in geometry formulas). */
-  gd?: GuidePoint[],
+  /**
+   * Shape guides (calculated points used in geometry formulas).
+   */
+  gd?: GuidePoint[];
 
-  /** Connection points for attaching connectors to the shape. */
-  cxn?: ConnectionPoint[],
+  /**
+   * Connection points for attaching connectors to the shape.
+   */
+  cxn?: ConnectionPoint[];
 
-  /** Line/outline styling properties. */
-  line?: Line,
+  /**
+   * Line/outline styling properties.
+   */
+  line?: Line;
 
-  /** Fill styling (solid, gradient, pattern, image, or none). */
-  fill?: Fill,
+  /**
+   * Fill styling (solid, gradient, pattern, image, or none).
+   */
+  fill?: Fill;
 };

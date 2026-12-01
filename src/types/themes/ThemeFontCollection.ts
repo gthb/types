@@ -10,11 +10,17 @@ import type { ThemeTextFont } from './ThemeTextFont.ts';
  * @group Themes
  */
 export type ThemeFontCollection = {
-  /** Latin script defaults. */
+  /**
+   * Latin script defaults.
+   */
   latin: ThemeTextFont;
-  /** East Asian script defaults. */
+  /**
+   * East Asian script defaults.
+   */
   eastAsian?: ThemeTextFont;
-  /** Complex script defaults. */
+  /**
+   * Complex script defaults.
+   */
   complexScript?: ThemeTextFont;
   /**
    * Additional fonts used for language-specific fonts in themes. For example, one can specify a

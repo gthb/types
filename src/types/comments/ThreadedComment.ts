@@ -22,9 +22,13 @@ export type ThreadedComment = {
    * no strict requirement.
    */
   parentId?: string;
-  /** A1-style reference to the cell this comment is attached to. */
+  /**
+   * A1-style reference to the cell this comment is attached to.
+   */
   ref: CellId;
-  /** Date and time the comment was written, as an ISO formatted string. */
+  /**
+   * Date and time the comment was written, as an ISO formatted string.
+   */
   datetime?: string;
   /**
    * Unique identifier of the person who authored this comment. Use this to find the person's
@@ -34,10 +38,16 @@ export type ThreadedComment = {
    * no strict requirement.
    */
   personId: string;
-  /** The comment text content. */
+  /**
+   * The comment text content.
+   */
   text: string;
-  /** Whether the comment has been marked as resolved. */
+  /**
+   * Whether the comment has been marked as resolved.
+   */
   resolved?: boolean;
-  /** {@link TextRun | Text runs} that annotate ranges within the comment text. */
+  /**
+   * {@link TextRun | Text runs} that annotate ranges within the comment text.
+   */
   runs?: (MentionTextRun | HyperlinkTextRun)[];
 };

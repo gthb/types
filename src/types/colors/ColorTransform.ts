@@ -25,7 +25,8 @@ export type ColorTransform =
   {
     /**
      * Produces a lighter version of the input colour. A 10% tint is 10% of the input colour
-     * combined with 90% white. */
+     * combined with 90% white.
+     */
     type: 'tint';
     /**
      * Percentage (clamped to 0-100).
@@ -45,10 +46,12 @@ export type ColorTransform =
      * @min 0
      * @max 100
      */
-    value: number
+    value: number;
   } |
   {
-    /** Alters the input colour to have the specified opacity, but with its colour unchanged. */
+    /**
+     * Alters the input colour to have the specified opacity, but with its colour unchanged.
+     */
     type: 'alpha';
     /**
      * Percentage (clamped to 0-100).
@@ -89,9 +92,9 @@ export type ColorTransform =
   } |
   {
     /**
-    * Alters the input colour so it has the specified hue, but with its saturation and luminance
-    * unchanged.
-    */
+     * Alters the input colour so it has the specified hue, but with its saturation and luminance
+     * unchanged.
+     */
     type: 'hue';
     /**
      * Degrees (clamped to 0-360).
@@ -118,7 +121,9 @@ export type ColorTransform =
      * unchanged.
      */
     type: 'hueOff';
-    /** Degrees. */
+    /**
+     * Degrees.
+     */
     value: number;
   } |
 
@@ -128,7 +133,9 @@ export type ColorTransform =
      * unchanged.
      */
     type: 'sat';
-    /** Unbounded percentage. */
+    /**
+     * Unbounded percentage.
+     */
     value: number;
   } |
   {
@@ -139,7 +146,9 @@ export type ColorTransform =
      * the saturation.
      */
     type: 'satMod';
-    /** Unbounded percentage. */
+    /**
+     * Unbounded percentage.
+     */
     value: number;
   } |
   {
@@ -148,7 +157,9 @@ export type ColorTransform =
      * unchanged. A 10% offset to 20% saturation yields 30% saturation.
      */
     type: 'satOff';
-    /** Unbounded percentage. */
+    /**
+     * Unbounded percentage.
+     */
     value: number;
   } |
   {
@@ -157,7 +168,9 @@ export type ColorTransform =
      * unchanged.
      */
     type: 'lum';
-    /** Unbounded percentage. */
+    /**
+     * Unbounded percentage.
+     */
     value: number;
   } |
   {
@@ -168,7 +181,9 @@ export type ColorTransform =
      * luminance.
      */
     type: 'lumMod';
-    /** Unbounded percentage. */
+    /**
+     * Unbounded percentage.
+     */
     value: number;
   } |
   {
@@ -177,7 +192,9 @@ export type ColorTransform =
      * unchanged.
      */
     type: 'lumOff';
-    /** Unbounded percentage. */
+    /**
+     * Unbounded percentage.
+     */
     value: number;
   } |
   {
@@ -186,7 +203,9 @@ export type ColorTransform =
      * components unchanged.
      */
     type: 'red';
-    /** Unbounded percentage. */
+    /**
+     * Unbounded percentage.
+     */
     value: number;
   } |
   {
@@ -195,7 +214,9 @@ export type ColorTransform =
      * modulate reduces the red component by half. A 200% red modulate doubles the red component.
      */
     type: 'redMod';
-    /** Unbounded percentage. */
+    /**
+     * Unbounded percentage.
+     */
     value: number;
   } |
   {
@@ -204,7 +225,9 @@ export type ColorTransform =
      * unchanged.
      */
     type: 'redOff';
-    /** Unbounded percentage. */
+    /**
+     * Unbounded percentage.
+     */
     value: number;
   } |
   {
@@ -213,7 +236,9 @@ export type ColorTransform =
      * components unchanged.
      */
     type: 'green';
-    /** Unbounded percentage. */
+    /**
+     * Unbounded percentage.
+     */
     value: number;
   } |
   {
@@ -224,7 +249,9 @@ export type ColorTransform =
      * green component.
      */
     type: 'greenMod';
-    /** Unbounded percentage. */
+    /**
+     * Unbounded percentage.
+     */
     value: number;
   } |
   {
@@ -233,7 +260,9 @@ export type ColorTransform =
      * unchanged.
      */
     type: 'greenOff';
-    /** Unbounded percentage. */
+    /**
+     * Unbounded percentage.
+     */
     value: number;
   } |
   {
@@ -242,7 +271,9 @@ export type ColorTransform =
      * components unchanged.
      */
     type: 'blue';
-    /** Unbounded percentage. */
+    /**
+     * Unbounded percentage.
+     */
     value: number;
   } |
   {
@@ -253,7 +284,9 @@ export type ColorTransform =
      * component.
      */
     type: 'blueMod';
-    /** Unbounded percentage. */
+    /**
+     * Unbounded percentage.
+     */
     value: number;
   } |
   {
@@ -262,7 +295,9 @@ export type ColorTransform =
      * components unchanged.
      */
     type: 'blueOff';
-    /** Unbounded percentage. */
+    /**
+     * Unbounded percentage.
+     */
     value: number;
   } |
   {
@@ -270,33 +305,33 @@ export type ColorTransform =
      * Specifies that the colour rendered should be the complement of the input colour with the
      * complement being defined as such.
      */
-    type: 'comp'
+    type: 'comp';
   } |
   {
     /**
      * Specifies the inverse of the input colour. For example, the inverse of red (1, 0, 0) is cyan
      * (0, 1, 1 ).
      */
-    type: 'inv'
+    type: 'inv';
   } |
   {
     /**
      * Specifies a grey scale of the input colour, taking into relative intensities of the red,
      * green, and blue primaries.
      */
-    type: 'gray'
+    type: 'gray';
   } |
   {
     /**
      * Specifies that the output colour rendered by the generating application should be the sRGB
      * gamma shift of the input colour.
      */
-    type: 'gamma'
+    type: 'gamma';
   } |
   {
     /**
      * Specifies that the output colour rendered by the generating application should be the inverse
      * sRGB gamma shift of the input colour.
      */
-    type: 'invGamma'
+    type: 'invGamma';
   };

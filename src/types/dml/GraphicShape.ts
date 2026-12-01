@@ -11,21 +11,33 @@ import type { TextBody } from './shape/text/index.ts';
  * @group Drawings
  */
 export type GraphicShape = {
-  /** Type discriminator for basic shapes. */
-  type: 'shape',
+  /**
+   * Type discriminator for basic shapes.
+   */
+  type: 'shape';
 
-  /** Unique identifier for this shape. */
-  id: string,
+  /**
+   * Unique identifier for this shape.
+   */
+  id: string;
 
-  /** Display name of the shape. */
-  name: string,
+  /**
+   * Display name of the shape.
+   */
+  name: string;
 
-  /** 2D transformation (position, rotation, scale). */
-  xfrm?: Xfrm,
+  /**
+   * 2D transformation (position, rotation, scale).
+   */
+  xfrm?: Xfrm;
 
-  /** Visual styling properties (fill, line, effects, geometry preset, etc.). */
-  shape?: Shape,
+  /**
+   * Visual styling properties (fill, line, effects, geometry preset, etc.).
+   */
+  shape?: Shape;
 
-  /** Optional text content displayed within the shape. */
-  text?: TextBody,
+  /**
+   * Optional text content displayed within the shape.
+   */
+  text?: TextBody;
 };

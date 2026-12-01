@@ -24,81 +24,83 @@ import type { TextWrapping } from './TextWrapping.ts';
 export type TextBody = {
   /**
    * Vertical anchoring/alignment of text within the shape.
-   * @defaultValue "t"
+   * @default "t"
    */
-  anchor?: TextAnchoring,
+  anchor?: TextAnchoring;
 
   /**
    * Whether text is centered at the anchor point.
-   * @defaultValue false
+   * @default false
    */
-  anchorCtr?: boolean,
+  anchorCtr?: boolean;
 
   /**
    * Number of text columns.
-   * @defaultValue 1
+   * @default 1
    */
-  numCol?: number,
+  numCol?: number;
 
   /**
    * Text rotation in 60,000ths of a degree (e.g., 5400000 = 90 degrees).
-   * @defaultValue 0
+   * @default 0
    */
-  rot?: DmlAngle,
+  rot?: DmlAngle;
 
   /**
    * Whether columns flow right-to-left.
-   * @defaultValue false
+   * @default false
    */
-  rtlCol?: boolean,
+  rtlCol?: boolean;
 
   /**
    * Spacing between columns in EMUs.
-   * @defaultValue 0
+   * @default 0
    */
-  spcCol?: PositiveCoordinate,
+  spcCol?: PositiveCoordinate;
 
   /**
    * Whether to apply spacing before first and after last paragraph.
-   * @defaultValue false
+   * @default false
    */
-  spcFirstLastPara?: boolean,
+  spcFirstLastPara?: boolean;
 
   /**
    * Keep text upright regardless of shape rotation.
-   * @defaultValue false
+   * @default false
    */
-  upright?: boolean,
+  upright?: boolean;
 
   /**
    * Text orientation is vertical (top-to-bottom).
-   * @defaultValue "horz"
+   * @default "horz"
    */
-  vert?: TextVerticalType,
+  vert?: TextVerticalType;
 
   /**
    * Horizontal overflow behavior.
-   * @defaultValue "overflow"
+   * @default "overflow"
    */
-  horzOverflow?: TextHorzOverflow,
+  horzOverflow?: TextHorzOverflow;
 
   /**
    * Vertical overflow behavior.
-   * @defaultValue "overflow"
+   * @default "overflow"
    */
-  vertOverflow?: TextVertOverflow,
+  vertOverflow?: TextVertOverflow;
 
   /**
    * Text wrapping behavior.
-   * @defaultValue "square"
+   * @default "square"
    */
-  wrap?: TextWrapping,
+  wrap?: TextWrapping;
 
   /**
    * Defines an inset or internal margins for a text box within a shape.
    */
-  inset?: InsetRect,
+  inset?: InsetRect;
 
-  /** Array of paragraphs containing the text content. */
-  p: Paragraph[],
+  /**
+   * Array of paragraphs containing the text content.
+   */
+  p: Paragraph[];
 };

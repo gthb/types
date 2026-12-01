@@ -9,11 +9,17 @@ export type HAlign =
    * times are right- aligned. Boolean types are centered.
    */
   'general' |
-  /** Aligns content at the left edge of the cell (even in RTL mode). */
+  /**
+   * Aligns content at the left edge of the cell (even in RTL mode).
+   */
   'left' |
-  /** The horizontal alignment is centered, meaning the text is centered across the cell. */
+  /**
+   * The horizontal alignment is centered, meaning the text is centered across the cell.
+   */
   'center' |
-  /** Aligns content at the right edge of the cell (even in RTL mode). */
+  /**
+   * Aligns content at the right edge of the cell (even in RTL mode).
+   */
   'right' |
   /**
    * Indicates that the value of the cell should be filled across the entire width of the cell. If
@@ -26,7 +32,9 @@ export type HAlign =
    * (except the last line).
    */
   'justify' |
-  /** The horizontal alignment is centered across multiple cells. */
+  /**
+   * The horizontal alignment is centered across multiple cells.
+   */
   'centerContinuous' |
   /**
    * Indicates that each 'word' in each line of text inside the cell is evenly distributed across

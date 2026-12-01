@@ -15,19 +15,31 @@ import type { WorksheetView } from './WorksheetView.ts';
  * @group Workbooks
  */
 export type Worksheet = {
-  /** Name of the worksheet. */
+  /**
+   * Name of the worksheet.
+   */
   name: string;
-  /** The cells belonging to the worksheet that have some data attached. */
+  /**
+   * The cells belonging to the worksheet that have some data attached.
+   */
   cells: Record<CellId, Cell>;
   comments?: ThreadedComment[];
   notes?: Note[];
-  /** Widths and styles of the columns in the worksheet. */
+  /**
+   * Widths and styles of the columns in the worksheet.
+   */
   columns?: GridSize[];
-  /** Heights and styles of the rows in the worksheet. */
+  /**
+   * Heights and styles of the rows in the worksheet.
+   */
   rows?: GridSize[];
-  /** Ranges that capture which cells have been merged. */
+  /**
+   * Ranges that capture which cells have been merged.
+   */
   merges?: string[];
-  /** A collection of default properties that apply to cells, rows, or columns in the worksheet. */
+  /**
+   * A collection of default properties that apply to cells, rows, or columns in the worksheet.
+   */
   defaults?: WorksheetDefaults;
   /**
    * Whether or not the sheet should be shown to a user in a UI displaying the workbook.
@@ -39,9 +51,13 @@ export type Worksheet = {
    * @see {@link https://exceloffthegrid.com/make-excel-sheets-very-hidden/}
    */
   hidden?: 0 | 1 | 2;
-  /** The different display configurations saved for the worksheet. */
+  /**
+   * The different display configurations saved for the worksheet.
+   */
   views?: WorksheetView[];
-  /** A list of drawings that appear in this worksheet. */
+  /**
+   * A list of drawings that appear in this worksheet.
+   */
   drawings?: Drawing[];
   /**
    * Conditional formatting rules for this worksheet.

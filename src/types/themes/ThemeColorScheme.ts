@@ -8,30 +8,56 @@ import type { Color } from '../colors/Color.ts';
  * @group Themes
  */
 export type ThemeColorScheme = {
-  /** Colour scheme name. */
+  /**
+   * Colour scheme name.
+   */
   name: string;
-  /** The "light 1" colour. */
+  /**
+   * The "light 1" colour.
+   */
   lt1: Color;
-  /** The "dark 1" colour. */
+  /**
+   * The "dark 1" colour.
+   */
   dk1: Color;
-  /** The "light 2" colour. */
+  /**
+   * The "light 2" colour.
+   */
   lt2: Color;
-  /** The "dark 2" colour. */
+  /**
+   * The "dark 2" colour.
+   */
   dk2: Color;
-  /** Accent 1 colour. */
+  /**
+   * Accent 1 colour.
+   */
   accent1: Color;
-  /** Accent 2 colour. */
+  /**
+   * Accent 2 colour.
+   */
   accent2: Color;
-  /** Accent 3 colour. */
+  /**
+   * Accent 3 colour.
+   */
   accent3: Color;
-  /** Accent 4 colour. */
+  /**
+   * Accent 4 colour.
+   */
   accent4: Color;
-  /** Accent 5 colour. */
+  /**
+   * Accent 5 colour.
+   */
   accent5: Color;
-  /** Accent 6 colour. */
+  /**
+   * Accent 6 colour.
+   */
   accent6: Color;
-  /** Unvisited hyperlink colour. */
+  /**
+   * Unvisited hyperlink colour.
+   */
   hlink: Color;
-  /** Visited hyperlink colour. */
+  /**
+   * Visited hyperlink colour.
+   */
   folHlink: Color;
 };

@@ -21,13 +21,13 @@ export type ShapeStyle = {
   line?: {
     /**
      * The color to use for the placeholder color in the line style.
-    */
-    color: Color,
+     */
+    color: Color;
     /**
      * The 0-based index of a style in the theme's line styles.
      */
-    index: number
-  },
+    index: number;
+  };
   /**
    * The shape's fill, as a style from the theme's fill styles (`formatScheme.fills`) or
    * background fill styles (`formatScheme.backgroundFills`).
@@ -36,19 +36,19 @@ export type ShapeStyle = {
     /**
      * The color to use for the placeholder color in the fill style.
      */
-    color: Color,
+    color: Color;
     /**
      * The 0-based index of a style in the theme's fill styles, or in its background fill styles
      * when `background` is true.
      */
-    index: number,
+    index: number;
     /**
      * Whether the index refers to the theme's background fill styles.
      *
      * @default false
      */
-    background?: boolean,
-  },
+    background?: boolean;
+  };
   /**
    * The shape's effects (such as shadows or glows), as a style from the theme's effect styles.
    * JSF doesn't include the theme's effect styles yet.
@@ -56,24 +56,24 @@ export type ShapeStyle = {
   effect?: {
     /**
      * The color to use for the placeholder color in the effect style.
-     * */
-    color: Color,
+     */
+    color: Color;
     /**
      * The 0-based index of a style in the theme's effect styles.
      */
-    index: number
-  },
+    index: number;
+  };
   /**
    * The font and color of the shape's text, as one of the theme's fonts (`fontScheme`).
    */
   font?: {
     /**
      * The color of the shape's text.
-     * */
-    color: Color,
+     */
+    color: Color;
     /**
      * Which of the theme's fonts the text uses: the major (headings) or minor (body) font, or none.
      */
-    index: FontStyleIndex
-  },
+    index: FontStyleIndex;
+  };
 };

@@ -6,8 +6,12 @@ import type { PixelValue } from '../PixelValue.ts';
  * @group Workbooks
  */
 export type WorksheetDefaults = {
-  /** Default width of the UI-grid column. */
+  /**
+   * Default width of the UI-grid column.
+   */
   colWidth: PixelValue;
-  /** Default height of the UI-grid height. */
+  /**
+   * Default height of the UI-grid height.
+   */
   rowHeight: PixelValue;
 };

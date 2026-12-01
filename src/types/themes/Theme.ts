@@ -20,7 +20,7 @@ export type Theme = {
   name?: string;
   /**
    * Theme colour palette.
-  */
+   */
   colorScheme: ThemeColorScheme;
   /**
    * Theme major/minor font choice.

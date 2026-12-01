@@ -12,24 +12,34 @@ import type { RectAlignment } from '../RectAlignment.ts';
  * @group Drawings
  */
 export type Tile = {
-  /** Additional horizontal offset after alignment, in EMUs. */
-  tx?: EmuValue,
+  /**
+   * Additional horizontal offset after alignment, in EMUs.
+   */
+  tx?: EmuValue;
 
-  /** Additional vertical offset after alignment, in EMUs. */
-  ty?: EmuValue,
+  /**
+   * Additional vertical offset after alignment, in EMUs.
+   */
+  ty?: EmuValue;
 
-  /** Horizontal scale factor to apply to the source image. */
-  sx?: Percentage,
+  /**
+   * Horizontal scale factor to apply to the source image.
+   */
+  sx?: Percentage;
 
-  /** Vertical scale factor to apply to the source image. */
-  sy?: Percentage,
+  /**
+   * Vertical scale factor to apply to the source image.
+   */
+  sy?: Percentage;
 
-  /** Direction(s) in which to flip the source image while tiling. */
-  flip?: FlipAxis,
+  /**
+   * Direction(s) in which to flip the source image while tiling.
+   */
+  flip?: FlipAxis;
 
   /**
    * Alignment position for the first tile relative to the shape bounds (applied after
    * sx/sy scaling, before tx/ty offset).
    */
-  align?: RectAlignment,
+  align?: RectAlignment;
 };

@@ -12,11 +12,17 @@ import type { PivotFilterType } from './PivotFilterType.ts';
  * @group PivotTables
  */
 export type PivotFilter = {
-  /** Index of the pivot field this filter applies to. */
+  /**
+   * Index of the pivot field this filter applies to.
+   */
   fieldIndex: integer;
-  /** The filter type. */
+  /**
+   * The filter type.
+   */
   type: PivotFilterType;
-  /** Unique identifier for this filter within the pivot table. */
+  /**
+   * Unique identifier for this filter within the pivot table.
+   */
   id: integer;
   /**
    * Evaluation order for multiple filters. Lower values are evaluated first.
@@ -24,25 +30,45 @@ export type PivotFilter = {
    * @default 0
    */
   evalOrder?: integer;
-  /** Member property field index (OLAP). */
+  /**
+   * Member property field index (OLAP).
+   */
   mpFld?: integer;
-  /** Measure hierarchy index (OLAP). */
+  /**
+   * Measure hierarchy index (OLAP).
+   */
   iMeasureHier?: integer;
-  /** Measure field index used for value-based filters. */
+  /**
+   * Measure field index used for value-based filters.
+   */
   iMeasureFld?: integer;
-  /** Display name for the filter. */
+  /**
+   * Display name for the filter.
+   */
   name?: string;
-  /** Description of the filter. */
+  /**
+   * Description of the filter.
+   */
   description?: string;
-  /** First string value for comparison-based filters. */
+  /**
+   * First string value for comparison-based filters.
+   */
   stringValue1?: string;
-  /** Second string value for between/not-between filters. */
+  /**
+   * Second string value for between/not-between filters.
+   */
   stringValue2?: string;
-  /** Auto-filter criteria that implement this pivot filter. */
+  /**
+   * Auto-filter criteria that implement this pivot filter.
+   */
   autoFilter?: {
-    /** The reference range for the auto-filter. */
+    /**
+     * The reference range for the auto-filter.
+     */
     ref?: CellRange;
-    /** Filter columns with their criteria. */
+    /**
+     * Filter columns with their criteria.
+     */
     filterColumns?: PivotAutoFilterColumn[];
   };
 };

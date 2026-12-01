@@ -9,15 +9,23 @@ import type { Percentage } from '../../Percentage.ts';
  * @group Drawings
  */
 export type RelativeRect = {
-  /** Top edge offset as percentage from top. */
+  /**
+   * Top edge offset as percentage from top.
+   */
   t: Percentage;
 
-  /** Left edge offset as percentage from left. */
+  /**
+   * Left edge offset as percentage from left.
+   */
   l: Percentage;
 
-  /** Bottom edge offset as percentage from bottom. */
+  /**
+   * Bottom edge offset as percentage from bottom.
+   */
   b: Percentage;
 
-  /** Right edge offset as percentage from right. */
+  /**
+   * Right edge offset as percentage from right.
+   */
   r: Percentage;
 };

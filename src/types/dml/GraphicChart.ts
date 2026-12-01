@@ -6,23 +6,31 @@ import type { Xfrm } from './Xfrm.ts';
  * @group Drawings
  */
 export type GraphicChart = {
-  /** Type discriminator for a chart. */
-  type: 'chart',
+  /**
+   * Type discriminator for a chart.
+   */
+  type: 'chart';
 
-  /** Unique identifier for this chart. */
-  id: string,
+  /**
+   * Unique identifier for this chart.
+   */
+  id: string;
 
-  /** Display name of the chart. */
-  name: string,
+  /**
+   * Display name of the chart.
+   */
+  name: string;
 
   /**
    * The key of the chart in {@link Workbook.charts}.
    */
-  chartId: string,
+  chartId: string;
 
   // XXX: Will be added in a future update.
   // locked?: any,
 
-  /** 2D transformation (position, rotation, scale). */
-  xfrm?: Xfrm,
+  /**
+   * 2D transformation (position, rotation, scale).
+   */
+  xfrm?: Xfrm;
 };

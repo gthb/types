@@ -6,6 +6,8 @@
  * @group Drawings
  */
 export type GroupFill = {
-  /** Type discriminator for group fills. */
+  /**
+   * Type discriminator for group fills.
+   */
   type: 'group';
 };

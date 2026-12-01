@@ -47,7 +47,9 @@ export type PivotField = {
    * @default 'manual'
    */
   sortType?: 'manual' | 'ascending' | 'descending';
-  /** The items in this field, representing unique values and special entries. */
+  /**
+   * The items in this field, representing unique values and special entries.
+   */
   items?: PivotFieldItem[];
 
   // --- Layout mode ---
@@ -85,12 +87,16 @@ export type PivotField = {
    * @default true
    */
   defaultSubtotal?: boolean;
-  /** Custom caption for the subtotal row. */
+  /**
+   * Custom caption for the subtotal row.
+   */
   subtotalCaption?: string;
 
   // --- Number format ---
 
-  /** The number format code for this field's data (e.g. `"General"`, `"#,##0"`). */
+  /**
+   * The number format code for this field's data (e.g. `"General"`, `"#,##0"`).
+   */
   numFmt?: string;
 
   // --- UI/drag behavior (round-trip fidelity) ---
@@ -187,7 +193,9 @@ export type PivotField = {
    * own labels).
    */
   autoSortScope?: PivotArea;
-  /** Whether sorting is deferred to the data source. */
+  /**
+   * Whether sorting is deferred to the data source.
+   */
   dataSourceSort?: boolean;
   /**
    * Whether the field defaults to no auto-sort (manual sort).
@@ -195,7 +203,9 @@ export type PivotField = {
    * @default false
    */
   nonAutoSortDefault?: boolean;
-  /** Index of the data field used for ranking. */
+  /**
+   * Index of the data field used for ranking.
+   */
   rankBy?: integer;
 
   // --- OLAP-specific (round-trip fidelity) ---
@@ -206,7 +216,9 @@ export type PivotField = {
    * @default false
    */
   hiddenLevel?: boolean;
-  /** The unique member property for this field (OLAP). */
+  /**
+   * The unique member property for this field (OLAP).
+   */
   uniqueMemberProperty?: string;
   /**
    * Whether all items in this field are drilled down.

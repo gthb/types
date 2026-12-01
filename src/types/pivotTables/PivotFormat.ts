@@ -21,7 +21,9 @@ export type PivotFormat = {
    * @default 'formatting'
    */
   action?: 'formatting' | 'blank';
-  /** The pivot table region this format applies to. */
+  /**
+   * The pivot table region this format applies to.
+   */
   pivotArea: PivotArea;
   /**
    * The formatting to overlay on the area's cells. Only the properties present apply; everything

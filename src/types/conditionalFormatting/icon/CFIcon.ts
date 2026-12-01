@@ -8,8 +8,12 @@ import type { CFIconSetName } from './CFIconSetName.ts';
  * @group ConditionalFormatting
  */
 export type CFIcon = {
-  /** Which built-in icon set to pull the icon from. */
+  /**
+   * Which built-in icon set to pull the icon from.
+   */
   setName: CFIconSetName;
-  /** Zero-based position of the icon within `setName`. */
+  /**
+   * Zero-based position of the icon within `setName`.
+   */
   index: integer;
 };

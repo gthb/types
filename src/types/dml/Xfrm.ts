@@ -11,21 +11,23 @@ import type { FlipAxis } from './shape/index.ts';
 export type Xfrm = {
   /**
    * Which axes the shape should be flipped about.
-   * @defaultValue "none"
+   * @default "none"
    */
-  flip?: FlipAxis,
+  flip?: FlipAxis;
 
   /**
    * Rotation angle in 60,000ths of a degree.
-   * @defaultValue 0
+   * @default 0
    */
-  rot?: DmlAngle,
+  rot?: DmlAngle;
 
   /**
    * Offset/position of the graphic object.
    */
-  off?: Point,
+  off?: Point;
 
-  /** Extents/size of the graphic object. */
-  ext?: Extent,
+  /**
+   * Extents/size of the graphic object.
+   */
+  ext?: Extent;
 };

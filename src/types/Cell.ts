@@ -24,7 +24,9 @@ export type Cell = {
    * @see {@link Workbook.formulas}
    */
   f?: string | integer;
-  /** The range of enclosing array if the formula is an array formula. */
+  /**
+   * The range of enclosing array if the formula is an array formula.
+   */
   F?: string;
   /**
    * True if the formula is a CSE (Ctrl+Shift+Enter) array formula rather
@@ -54,6 +56,8 @@ export type Cell = {
    * property). For an error, the value is the error's name, an {@link ErrorName}.
    */
   t?: CellValueType;
-  /** Data table configuration. Present on the master cell of a data table range. */
+  /**
+   * Data table configuration. Present on the master cell of a data table range.
+   */
   dt?: DataTable;
 };

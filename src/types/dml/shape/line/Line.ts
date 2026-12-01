@@ -21,24 +21,26 @@ import type { LineStyle } from './LineStyle.ts';
  * @group Drawings
  */
 export type Line = {
-  /** Compound line type for creating multi-stroke effects. */
+  /**
+   * Compound line type for creating multi-stroke effects.
+   */
   cmpd?: LineCompoundType;
 
   /**
    * Line cap style determining how line endpoints are rendered.
-   * @defaultValue "flat"
+   * @default "flat"
    */
   cap?: LineCapType;
 
   /**
    * Line join style determining how line segment connections are rendered.
-   * @defaultValue "miter"
+   * @default "miter"
    */
   join?: LineJoinType;
 
   /**
    * Line alignment relative to the shape path (centered on path or inset)
-   * @defaultValue "ctr"
+   * @default "ctr"
    */
   align?: LineAlignment;
 
@@ -59,9 +61,13 @@ export type Line = {
    */
   style?: LineStyle | DashStop[];
 
-  /** Arrow or decoration at the start of the line. */
+  /**
+   * Arrow or decoration at the start of the line.
+   */
   head?: LineEnd;
 
-  /** Arrow or decoration type at the end of the line. */
+  /**
+   * Arrow or decoration type at the end of the line.
+   */
   tail?: LineEnd;
 };

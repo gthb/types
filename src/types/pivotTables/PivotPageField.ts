@@ -7,7 +7,9 @@ import type { integer } from '../integer.ts';
  * @group PivotTables
  */
 export type PivotPageField = {
-  /** Index into the pivot table's {@link PivotField} array (and the cache's field array). */
+  /**
+   * Index into the pivot table's {@link PivotField} array (and the cache's field array).
+   */
   fieldIndex: integer;
   /**
    * The index of the currently selected item in the field's items list. When absent, all items are

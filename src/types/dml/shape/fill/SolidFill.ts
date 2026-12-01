@@ -8,9 +8,13 @@ import type { Color } from '../../../colors/Color.ts';
  * @group Drawings
  */
 export type SolidFill = {
-  /** Type discriminator for solid fills. */
+  /**
+   * Type discriminator for solid fills.
+   */
   type: 'solid';
 
-  /** Background color for the solid fill. */
+  /**
+   * Background color for the solid fill.
+   */
   bg?: Color;
 };

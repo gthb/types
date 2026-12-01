@@ -21,8 +21,12 @@ export type PivotConditionalFormat = {
    * @default 'none'
    */
   type?: PivotConditionalFormatType;
-  /** The priority of this conditional formatting rule (1-based). */
+  /**
+   * The priority of this conditional formatting rule (1-based).
+   */
   priority: integer;
-  /** The pivot table regions this conditional format applies to. */
+  /**
+   * The pivot table regions this conditional format applies to.
+   */
   pivotAreas: PivotArea[];
 };

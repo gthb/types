@@ -12,21 +12,33 @@ import type { RelativeRect } from '../RelativeRect.ts';
  * @group Drawings
  */
 export type GradientPathFill = {
-  /** Type discriminator for path gradient fills. */
+  /**
+   * Type discriminator for path gradient fills.
+   */
   type: 'pathGradient';
 
-  /** Array of color stops defining the gradient color transitions. */
-  colorStops: GradientColorStop[],
+  /**
+   * Array of color stops defining the gradient color transitions.
+   */
+  colorStops: GradientColorStop[];
 
-  /** Path type determining the gradient shape (circle, rectangle, or shape contour). */
+  /**
+   * Path type determining the gradient shape (circle, rectangle, or shape contour).
+   */
   path: PathFillType;
 
-  /** Rectangle defining the gradient's focus area (relative coordinates). */
+  /**
+   * Rectangle defining the gradient's focus area (relative coordinates).
+   */
   fillToRect?: RelativeRect;
 
-  /** Direction(s) in which to flip the gradient pattern. */
+  /**
+   * Direction(s) in which to flip the gradient pattern.
+   */
   flip?: FlipAxis;
 
-  /** Whether the gradient should rotate when the shape is rotated. */
+  /**
+   * Whether the gradient should rotate when the shape is rotated.
+   */
   rotWithShape?: boolean;
 };

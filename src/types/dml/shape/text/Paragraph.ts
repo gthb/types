@@ -4,6 +4,8 @@
  * @group Drawings
  */
 export type Paragraph = {
-  /** Text content. */
-  text: string,
+  /**
+   * Text content.
+   */
+  text: string;
 };

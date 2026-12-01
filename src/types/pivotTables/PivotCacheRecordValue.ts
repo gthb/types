@@ -13,4 +13,4 @@ import type { PivotCacheSharedItem } from './PivotCacheSharedItem.ts';
  */
 export type PivotCacheRecordValue =
   PivotCacheSharedItem |
-  { t: 'x', v: integer };
+  { t: 'x'; v: integer };

@@ -10,6 +10,8 @@ export type ThemeSupplementalFont = {
    * @see {@link https://en.wikipedia.org/wiki/ISO_15924}
    */
   script: string;
-  /** Font face to use for this script. */
+  /**
+   * Font face to use for this script.
+   */
   typeface: string;
 };

@@ -9,19 +9,19 @@ import type { LineEndType } from './LineEndType.ts';
 export type LineEnd = {
   /**
    * The type of decoration to render.
-   * @defaultValue "none"
+   * @default "none"
    */
-  type: LineEndType,
+  type: LineEndType;
 
   /**
    * Width size of the ending decoration.
-   * @defaultValue "med"
+   * @default "med"
    */
-  width?: LineEndSize,
+  width?: LineEndSize;
 
   /**
    * Length size of the ending decoration.
-   * @defaultValue "med"
+   * @default "med"
    */
-  len?: LineEndSize,
+  len?: LineEndSize;
 };
