@@ -26,7 +26,6 @@ export default defineConfig([
   {
     rules: {
       'no-shadow': 'off',
-      // type and interface members end with a comma, also on the last line
       '@stylistic/member-delimiter-style': [ 'error', {
         multiline: { delimiter: 'semi', requireLast: true },
         singleline: { delimiter: 'semi', requireLast: false },
