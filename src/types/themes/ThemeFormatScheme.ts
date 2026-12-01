@@ -10,7 +10,9 @@ import type { Line } from '../dml/shape/line/index.ts';
  * @group Themes
  */
 export type ThemeFormatScheme = {
-  /** Name of the format scheme. */
+  /**
+   * Name of the format scheme.
+   */
   name: string;
   /**
    * Fill styles. A shape style's fill index refers to these, unless it's marked as a background

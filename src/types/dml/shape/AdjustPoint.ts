@@ -8,6 +8,6 @@ import type { AdjustCoordinate } from './AdjustCoordinate.ts';
  * @group Drawings
  */
 export type AdjustPoint = {
-  x: AdjustCoordinate,
-  y: AdjustCoordinate
+  x: AdjustCoordinate;
+  y: AdjustCoordinate;
 };

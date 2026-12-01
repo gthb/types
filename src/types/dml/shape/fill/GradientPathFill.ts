@@ -16,7 +16,7 @@ export type GradientPathFill = {
   type: 'pathGradient';
 
   /** Array of color stops defining the gradient color transitions. */
-  colorStops: GradientColorStop[],
+  colorStops: GradientColorStop[];
 
   /** Path type determining the gradient shape (circle, rectangle, or shape contour). */
   path: PathFillType;

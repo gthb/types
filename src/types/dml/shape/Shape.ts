@@ -20,39 +20,39 @@ import type { BlackWhiteMode } from './BlackWhiteMode.ts';
  */
 export type Shape = {
   /** 2D transformation (position, rotation, scale). */
-  xfrm?: Xfrm,
+  xfrm?: Xfrm;
 
   /** Black-and-white rendering mode for grayscale or duotone display. */
-  bwMode?: BlackWhiteMode,
+  bwMode?: BlackWhiteMode;
 
   /** Preset shape type identifier (e.g., "rect", "ellipse", "roundRect"). */
-  preset?: string,
+  preset?: string;
 
   /** Visual style references (fill, line, effect styles from theme). */
-  style?: ShapeStyle,
+  style?: ShapeStyle;
 
   /** Custom geometry paths defining the shape outline. */
-  paths?: Path[],
+  paths?: Path[];
 
   /** Text margin rectangle (inset from shape bounds for text positioning). */
-  rect?: ShapeRect,
+  rect?: ShapeRect;
 
   // XXX: define a named union type?
   /** Adjustment handles, allowing interactive shape geometry modification. */
-  ah?: (AdjustValueHandleXY | AdjustValueHandlePolar)[],
+  ah?: (AdjustValueHandleXY | AdjustValueHandlePolar)[];
 
   /** Adjustment values (guide points that store user-adjustable parameters). */
-  av?: GuidePoint[],
+  av?: GuidePoint[];
 
   /** Shape guides (calculated points used in geometry formulas). */
-  gd?: GuidePoint[],
+  gd?: GuidePoint[];
 
   /** Connection points for attaching connectors to the shape. */
-  cxn?: ConnectionPoint[],
+  cxn?: ConnectionPoint[];
 
   /** Line/outline styling properties. */
-  line?: Line,
+  line?: Line;
 
   /** Fill styling (solid, gradient, pattern, image, or none). */
-  fill?: Fill,
+  fill?: Fill;
 };

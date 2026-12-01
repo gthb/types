@@ -11,17 +11,17 @@ import type { XfrmGroup } from './XfrmGroup.ts';
  */
 export type GraphicGroup = {
   /** Type discriminator for group shapes. */
-  type: 'group',
+  type: 'group';
 
   /** Unique identifier for this group. */
-  id: string,
+  id: string;
 
   /** Display name of the group. */
-  name: string,
+  name: string;
 
   /** Array of graphic objects contained within this group. */
-  content: Graphic[],
+  content: Graphic[];
 
   /** 2D transformation applied to the group (position, rotation, scale). */
-  xfrm?: XfrmGroup,
+  xfrm?: XfrmGroup;
 };

@@ -13,26 +13,26 @@ import type { GeomGuideName } from './GeomGuideName.ts';
  */
 export type AdjustValueHandlePolar = {
   /** Type discriminator for polar adjustment handles. */
-  type: 'polar',
+  type: 'polar';
 
   /** Name of the guide that this handle adjusts for angle. */
-  gdRefAng?: GeomGuideName,
+  gdRefAng?: GeomGuideName;
 
   /** Maximum angle value allowed for this handle (in degrees or reference to guide). */
-  maxAng?: GeomGuideName | DmlAngle,
+  maxAng?: GeomGuideName | DmlAngle;
 
   /** Minimum angle value allowed for this handle (in degrees or reference to guide). */
-  minAng?: GeomGuideName | DmlAngle,
+  minAng?: GeomGuideName | DmlAngle;
 
   /** Name of the guide that this handle adjusts for radius. */
-  gdRefR?: GeomGuideName,
+  gdRefR?: GeomGuideName;
 
   /** Maximum radius value allowed for this handle (in shape coordinates or reference to guide). */
-  maxR?: GeomGuideName | EmuValue,
+  maxR?: GeomGuideName | EmuValue;
 
   /** Minimum radius value allowed for this handle (in shape coordinates or reference to guide). */
-  minR?: GeomGuideName | EmuValue,
+  minR?: GeomGuideName | EmuValue;
 
   /** Position of the adjustment handle in the shape's coordinate system. */
-  pos: AdjustPoint,
+  pos: AdjustPoint;
 };

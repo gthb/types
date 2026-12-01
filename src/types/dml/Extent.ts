@@ -7,8 +7,8 @@ import type { PositiveCoordinate } from './PositiveCoordinate.ts';
  */
 export type Extent = {
   /** Horizontal size (X-axis). */
-  cx: PositiveCoordinate,
+  cx: PositiveCoordinate;
 
   /** Vertical size (Y-axis). */
-  cy: PositiveCoordinate
+  cy: PositiveCoordinate;
 };

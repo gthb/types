@@ -8,11 +8,11 @@ import type { Extent } from '../Extent.ts';
  */
 export type GraphicAnchorOneCell = {
   /** Type discriminator for a one-cell anchor. */
-  type: 'oneCell',
+  type: 'oneCell';
 
   /** The top/left position of the graphic in cell coordinates. */
-  from: CellOffset,
+  from: CellOffset;
 
   /** The size of the graphic in EMUs. */
-  ext: Extent,
+  ext: Extent;
 };

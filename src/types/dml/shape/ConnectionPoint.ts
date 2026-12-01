@@ -10,11 +10,11 @@ import type { GeomGuideName } from './GeomGuideName.ts';
  */
 export type ConnectionPoint = {
   /** The position of the connection point on the shape */
-  pos: AdjustPoint,
+  pos: AdjustPoint;
 
   /**
    * The angle of the connection point, either as a specific angle or a reference
    * to a geometry guide
    */
-  ang?: DmlAngle | GeomGuideName,
+  ang?: DmlAngle | GeomGuideName;
 };

@@ -21,5 +21,5 @@ export type WorkbookView = {
    *
    * @defaultValue 0
    */
-  activeSheet?: integer
+  activeSheet?: integer;
 };

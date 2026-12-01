@@ -11,20 +11,20 @@ import type { Xfrm } from './Xfrm.ts';
  */
 export type GraphicConnectionShape = {
   /** Type discriminator for connection shapes. */
-  type: 'connectionShape',
+  type: 'connectionShape';
 
   /** Unique identifier for this connection shape. */
-  id: string,
+  id: string;
 
   /** Display name of the connection shape. */
-  name: string,
+  name: string;
 
   /** Visual styling properties (line style, color, effects, etc.). */
-  shape?: Shape,
+  shape?: Shape;
 
   /** 2D transformation (position, rotation, scale). */
-  xfrm?: Xfrm,
+  xfrm?: Xfrm;
 
   /** Optional text content displayed on or near the connector. */
-  text?: TextBody,
+  text?: TextBody;
 };

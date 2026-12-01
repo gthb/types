@@ -9,7 +9,7 @@ export type DashStop = {
   /**
    * Length of the dash (relative to line width)
    * @min 0
-  */
+   */
   d: Percentage;
 
   /**

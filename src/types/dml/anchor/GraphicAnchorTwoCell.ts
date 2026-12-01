@@ -7,11 +7,11 @@ import type { CellOffset } from '../CellOffset.ts';
  */
 export type GraphicAnchorTwoCell = {
   /** Type discriminator for a two-cell anchor. */
-  type: 'twoCell',
+  type: 'twoCell';
 
   /** The top/left position of the graphic in cell coordinates. */
-  from: CellOffset,
+  from: CellOffset;
 
   /** The bottom/right position of the graphic in cell coordinates. */
-  to: CellOffset,
+  to: CellOffset;
 };

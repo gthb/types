@@ -7,22 +7,22 @@ import type { Xfrm } from './Xfrm.ts';
  */
 export type GraphicChart = {
   /** Type discriminator for a chart. */
-  type: 'chart',
+  type: 'chart';
 
   /** Unique identifier for this chart. */
-  id: string,
+  id: string;
 
   /** Display name of the chart. */
-  name: string,
+  name: string;
 
   /**
    * The key of the chart in {@link Workbook.charts}.
    */
-  chartId: string,
+  chartId: string;
 
   // XXX: Will be added in a future update.
   // locked?: any,
 
   /** 2D transformation (position, rotation, scale). */
-  xfrm?: Xfrm,
+  xfrm?: Xfrm;
 };

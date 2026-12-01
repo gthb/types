@@ -11,17 +11,17 @@ export type LineEnd = {
    * The type of decoration to render.
    * @defaultValue "none"
    */
-  type: LineEndType,
+  type: LineEndType;
 
   /**
    * Width size of the ending decoration.
    * @defaultValue "med"
    */
-  width?: LineEndSize,
+  width?: LineEndSize;
 
   /**
    * Length size of the ending decoration.
    * @defaultValue "med"
    */
-  len?: LineEndSize,
+  len?: LineEndSize;
 };

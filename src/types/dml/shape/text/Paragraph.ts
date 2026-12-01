@@ -5,5 +5,5 @@
  */
 export type Paragraph = {
   /** Text content. */
-  text: string,
+  text: string;
 };

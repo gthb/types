@@ -19,7 +19,7 @@ export type BlipFill = {
    * Reference to the media/image resource to use for this fill.
    * @see {@link Workbook.images}.
    */
-  mediaId: string,
+  mediaId: string;
 
   /**
    * Opacity value (0-100, where 100 is fully opaque).
@@ -27,13 +27,13 @@ export type BlipFill = {
    * @max 100
    * @defaultValue 0
    */
-  alpha?: Percentage,
+  alpha?: Percentage;
 
   /**
    * The DPI used to calculate the size of the blip.
    * When this value is not present the DPI in the blip is used.
    */
-  dpi?: integer,
+  dpi?: integer;
 
   /** Whether the blip should rotate when the shape is rotated. */
   rotWithShape?: boolean;
@@ -41,12 +41,12 @@ export type BlipFill = {
   /**
    * Rectangle defining the source crop area of the image (relative coordinates).
    */
-  srcRect?: RelativeRect,
+  srcRect?: RelativeRect;
 
   /**
    * Rectangle defining how the image should be stretched to fill the shape (relative coordinates).
    */
-  stretchRect?: RelativeRect,
+  stretchRect?: RelativeRect;
 
   /** Tiling properties for repeating the image pattern across the fill area. */
   tile?: Tile;

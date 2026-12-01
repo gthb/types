@@ -21,7 +21,7 @@ export type GradientLinearFill = {
   rotWithShape?: boolean;
 
   /** Array of color stops defining the gradient color transitions. */
-  colorStops: GradientColorStop[],
+  colorStops: GradientColorStop[];
 
   /** Angle of the gradient direction in 60,000ths of a degree. */
   angle?: DmlAngle;

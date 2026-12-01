@@ -1,17 +1,19 @@
-import borgarLint from "@borgar/eslint-config";
-import js from "@eslint/js";
-import { defineConfig } from "eslint/config";
-import globals from "globals";
-import tseslint from "typescript-eslint";
+import borgarLint from '@borgar/eslint-config';
+import js from '@eslint/js';
+import { defineConfig } from 'eslint/config';
+import globals from 'globals';
+import jsdoc from 'eslint-plugin-jsdoc';
+import tseslint from 'typescript-eslint';
 
 export default defineConfig([
+  { ignores: [ 'dist/', 'docs/' ] },
   {
-    files: ["**/*.ts"],
+    files: [ '**/*.ts' ],
     plugins: { js },
-    extends: ["js/recommended"],
+    extends: [ 'js/recommended' ],
     languageOptions: {
       globals: { ...globals.browser, ...globals.node },
-      parserOptions: { projectService: { allowDefaultProject: [] } },
+      parserOptions: { projectService: { allowDefaultProject: [ 'tsup.config.ts' ] } },
     },
   },
   tseslint.configs.recommended,
@@ -24,6 +26,45 @@ export default defineConfig([
   {
     rules: {
       'no-shadow': 'off',
+      // type and interface members end with a comma, also on the last line
+      '@stylistic/member-delimiter-style': [ 'error', {
+        multiline: { delimiter: 'semi', requireLast: true },
+        singleline: { delimiter: 'semi', requireLast: false },
+      } ],
+    },
+  },
+  {
+    files: [ '**/*.js' ],
+    extends: [ tseslint.configs.disableTypeChecked ],
+  },
+  {
+    // Doc comments. These rules all pass on the current code.
+    files: [ '**/*.ts' ],
+    plugins: { jsdoc },
+    settings: {
+      jsdoc: {
+        mode: 'typescript',
+        tagNamePreference: { augments: 'extends' },
+      },
+    },
+    rules: {
+      'jsdoc/check-tag-names': [ 'error', {
+        definedTags: [ 'group', 'min', 'max', 'pattern', 'defaultValue' ],
+      } ],
+      'jsdoc/empty-tags': 'error',
+      'jsdoc/no-types': 'error',
+      'jsdoc/valid-types': 'error',
+      'jsdoc/check-alignment': 'error',
+      'jsdoc/no-bad-blocks': 'error',
+      'jsdoc/no-blank-blocks': 'error',
+      'jsdoc/no-blank-block-descriptions': 'error',
+      'jsdoc/require-asterisk-prefix': 'error',
+      'jsdoc/check-line-alignment': 'error',
+      'jsdoc/require-jsdoc': [ 'error', {
+        publicOnly: true,
+        require: { FunctionDeclaration: false },
+        contexts: [ 'TSTypeAliasDeclaration' ],
+      } ],
     },
   },
 ]);

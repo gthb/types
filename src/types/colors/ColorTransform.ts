@@ -45,7 +45,7 @@ export type ColorTransform =
      * @min 0
      * @max 100
      */
-    value: number
+    value: number;
   } |
   {
     /** Alters the input colour to have the specified opacity, but with its colour unchanged. */
@@ -89,9 +89,9 @@ export type ColorTransform =
   } |
   {
     /**
-    * Alters the input colour so it has the specified hue, but with its saturation and luminance
-    * unchanged.
-    */
+     * Alters the input colour so it has the specified hue, but with its saturation and luminance
+     * unchanged.
+     */
     type: 'hue';
     /**
      * Degrees (clamped to 0-360).
@@ -270,33 +270,33 @@ export type ColorTransform =
      * Specifies that the colour rendered should be the complement of the input colour with the
      * complement being defined as such.
      */
-    type: 'comp'
+    type: 'comp';
   } |
   {
     /**
      * Specifies the inverse of the input colour. For example, the inverse of red (1, 0, 0) is cyan
      * (0, 1, 1 ).
      */
-    type: 'inv'
+    type: 'inv';
   } |
   {
     /**
      * Specifies a grey scale of the input colour, taking into relative intensities of the red,
      * green, and blue primaries.
      */
-    type: 'gray'
+    type: 'gray';
   } |
   {
     /**
      * Specifies that the output colour rendered by the generating application should be the sRGB
      * gamma shift of the input colour.
      */
-    type: 'gamma'
+    type: 'gamma';
   } |
   {
     /**
      * Specifies that the output colour rendered by the generating application should be the inverse
      * sRGB gamma shift of the input colour.
      */
-    type: 'invGamma'
+    type: 'invGamma';
   };
