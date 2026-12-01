@@ -6,9 +6,13 @@ import type { PositiveCoordinate } from './PositiveCoordinate.ts';
  * @group Drawings
  */
 export type Extent = {
-  /** Horizontal size (X-axis). */
+  /**
+   * Horizontal size (X-axis).
+   */
   cx: PositiveCoordinate;
 
-  /** Vertical size (Y-axis). */
+  /**
+   * Vertical size (Y-axis).
+   */
   cy: PositiveCoordinate;
 };

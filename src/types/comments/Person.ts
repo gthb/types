@@ -11,7 +11,9 @@ export type Person = {
    * no strict requirement.
    */
   id: string;
-  /** The person's name as it should be shown to other users. */
+  /**
+   * The person's name as it should be shown to other users.
+   */
   displayName: string;
   /**
    * Optional provider-issued user identifier that varies in format depending on the provider. See

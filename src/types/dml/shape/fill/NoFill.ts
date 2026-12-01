@@ -6,6 +6,8 @@
  * @group Drawings
  */
 export type NoFill = {
-  /** Type discriminator for none-fills. */
+  /**
+   * Type discriminator for none-fills.
+   */
   type: 'none';
 };

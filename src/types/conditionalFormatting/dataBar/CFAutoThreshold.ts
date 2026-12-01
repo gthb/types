@@ -6,6 +6,8 @@
  * @group ConditionalFormatting
  */
 export type CFAutoThreshold = {
-  /** Type discriminator. */
+  /**
+   * Type discriminator.
+   */
   type: 'autoMin' | 'autoMax';
 };

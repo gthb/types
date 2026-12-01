@@ -16,9 +16,13 @@
  * @group Workbooks
  */
 export type AlternateUrls = {
-  /** Absolute URL to the external resource (e.g. a OneDrive web URL). */
+  /**
+   * Absolute URL to the external resource (e.g. a OneDrive web URL).
+   */
   absoluteUrl?: string;
-  /** Relative URL to the external resource. */
+  /**
+   * Relative URL to the external resource.
+   */
   relativeUrl?: string;
   /**
    * OneDrive/SharePoint drive identifier Excel writes alongside cloud

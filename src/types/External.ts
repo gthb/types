@@ -8,7 +8,9 @@ import type { ExternalWorksheet } from './ExternalWorksheet.ts';
  * @group Workbooks
  */
 export type External = {
-  /** Filename being referenced. */
+  /**
+   * Filename being referenced.
+   */
   name: string;
   /**
    * Relevant worksheets from an external workbook.
@@ -17,7 +19,9 @@ export type External = {
    * workbooks will not be preserved.
    */
   sheets: ExternalWorksheet[];
-  /** Relevant defined names from an external workbook. */
+  /**
+   * Relevant defined names from an external workbook.
+   */
   names: ExternalDefinedName[];
   /**
    * Indicates that the path to the external workbook file is unknown or missing.

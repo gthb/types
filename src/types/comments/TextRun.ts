@@ -21,8 +21,12 @@ import type { integer } from '../integer.ts';
  * @group Workbooks
  */
 export type TextRun = {
-  /** Starting character position of the run in the text (zero-indexed). */
+  /**
+   * Starting character position of the run in the text (zero-indexed).
+   */
   start: integer;
-  /** Ending character position of the run in the text (zero-indexed, exclusive). */
+  /**
+   * Ending character position of the run in the text (zero-indexed, exclusive).
+   */
   end: integer;
 };

@@ -19,19 +19,33 @@ import type { DifferentialStyle } from '../styles/DifferentialStyle.ts';
  * @group Workbooks
  */
 export type Workbook = {
-  /** Name of the workbook. In the case of a .xlsx file it will be the filename. */
+  /**
+   * Name of the workbook. In the case of a .xlsx file it will be the filename.
+   */
   name: string;
-  /** An ordered array of the worksheets in the workbook. */
+  /**
+   * An ordered array of the worksheets in the workbook.
+   */
   sheets: Worksheet[];
-  /** An array of the workbook's defined names. */
+  /**
+   * An array of the workbook's defined names.
+   */
   names?: DefinedName[];
-  /** Metadata on the workbook's tables. */
+  /**
+   * Metadata on the workbook's tables.
+   */
   tables?: Table[];
-  /** Metadata on the workbook's pivot tables. */
+  /**
+   * Metadata on the workbook's pivot tables.
+   */
   pivotTables?: PivotTable[];
-  /** Directions on how formulas should be recalculated in the workbook. */
+  /**
+   * Directions on how formulas should be recalculated in the workbook.
+   */
   calculationProperties?: CalcProps;
-  /** Styles for cells in the workbook. */
+  /**
+   * Styles for cells in the workbook.
+   */
   styles?: Style[];
   /**
    * Differential styles ("dxf"): partial formatting records that can be referenced by index from
@@ -39,9 +53,13 @@ export type Workbook = {
    * style properties are combined with the cell's own styles.
    */
   diffStyles?: DifferentialStyle[];
-  /** Named cell style definitions (e.g. "Normal", "Heading 1"), keyed by style name. */
+  /**
+   * Named cell style definitions (e.g. "Normal", "Heading 1"), keyed by style name.
+   */
   namedStyles?: Record<string, NamedStyle>;
-  /** External cells referenced by the workbook. An external cell is a cell in another workbook. */
+  /**
+   * External cells referenced by the workbook. An external cell is a cell in another workbook.
+   */
   externals?: External[];
   /**
    * Deduplicated formulas used in the workbook. Stored in R1C1 notation. Two formulas are
@@ -49,7 +67,9 @@ export type Workbook = {
    * identical.
    */
   formulas?: string[];
-  /** The different display configurations saved for the workbook. */
+  /**
+   * The different display configurations saved for the workbook.
+   */
   views?: WorkbookView[];
   /**
    * Individuals who have written a threaded comment in this workbook, or who have been mentioned in

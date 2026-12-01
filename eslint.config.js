@@ -51,6 +51,10 @@ export default defineConfig([
       'jsdoc/check-tag-names': [ 'error', {
         definedTags: [ 'group', 'min', 'max', 'pattern', 'defaultValue' ],
       } ],
+      'jsdoc/multiline-blocks': [ 'error', {
+        noFinalLineText: true,
+        noSingleLineBlocks: true,
+      } ],
       'jsdoc/empty-tags': 'error',
       'jsdoc/no-types': 'error',
       'jsdoc/valid-types': 'error',

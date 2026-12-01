@@ -7,10 +7,16 @@
  */
 export type ScRgbColor = {
   type: 'scrgb';
-  /** Red value as a percentage. Can be outside the range 0-100. */
+  /**
+   * Red value as a percentage. Can be outside the range 0-100.
+   */
   red: number;
-  /** Green value as a percentage. Can be outside the range 0-100. */
+  /**
+   * Green value as a percentage. Can be outside the range 0-100.
+   */
   green: number;
-  /** Blue value as a percentage. Can be outside the range 0-100. */
+  /**
+   * Blue value as a percentage. Can be outside the range 0-100.
+   */
   blue: number;
 };

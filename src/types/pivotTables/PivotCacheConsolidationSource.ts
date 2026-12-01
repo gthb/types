@@ -13,8 +13,12 @@ export type PivotCacheConsolidationSource = {
    * @default true
    */
   autoPage?: boolean;
-  /** Page fields. Each inner array is one page field's item names. Up to 4. */
+  /**
+   * Page fields. Each inner array is one page field's item names. Up to 4.
+   */
   pages?: string[][];
-  /** The source ranges being consolidated. */
+  /**
+   * The source ranges being consolidated.
+   */
   rangeSets: PivotCacheConsolidationRangeSet[];
 };

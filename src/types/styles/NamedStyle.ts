@@ -12,7 +12,9 @@ import type { Style } from './Style.ts';
  * @group Workbooks
  */
 export type NamedStyle = Omit<Style, 'extendsStyle'> & {
-  /** The display name of the cell style (e.g. "Normal", "Heading 1"). */
+  /**
+   * The display name of the cell style (e.g. "Normal", "Heading 1").
+   */
   name: string;
   /**
    * The OOXML built-in style identifier, if this is a built-in style.

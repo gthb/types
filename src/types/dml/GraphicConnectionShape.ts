@@ -10,21 +10,33 @@ import type { Xfrm } from './Xfrm.ts';
  * @group Drawings
  */
 export type GraphicConnectionShape = {
-  /** Type discriminator for connection shapes. */
+  /**
+   * Type discriminator for connection shapes.
+   */
   type: 'connectionShape';
 
-  /** Unique identifier for this connection shape. */
+  /**
+   * Unique identifier for this connection shape.
+   */
   id: string;
 
-  /** Display name of the connection shape. */
+  /**
+   * Display name of the connection shape.
+   */
   name: string;
 
-  /** Visual styling properties (line style, color, effects, etc.). */
+  /**
+   * Visual styling properties (line style, color, effects, etc.).
+   */
   shape?: Shape;
 
-  /** 2D transformation (position, rotation, scale). */
+  /**
+   * 2D transformation (position, rotation, scale).
+   */
   xfrm?: Xfrm;
 
-  /** Optional text content displayed on or near the connector. */
+  /**
+   * Optional text content displayed on or near the connector.
+   */
   text?: TextBody;
 };

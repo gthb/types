@@ -26,6 +26,8 @@ export type Xfrm = {
    */
   off?: Point;
 
-  /** Extents/size of the graphic object. */
+  /**
+   * Extents/size of the graphic object.
+   */
   ext?: Extent;
 };

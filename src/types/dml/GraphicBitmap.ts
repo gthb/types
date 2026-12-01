@@ -8,13 +8,19 @@ import type { Xfrm } from './Xfrm.ts';
  * @group Drawings
  */
 export type GraphicBitmap = {
-  /** Type discriminator for bitmap graphics. */
+  /**
+   * Type discriminator for bitmap graphics.
+   */
   type: 'bitmap';
 
-  /** Unique identifier for this bitmap object. */
+  /**
+   * Unique identifier for this bitmap object.
+   */
   id: string;
 
-  /** Display name of the bitmap. */
+  /**
+   * Display name of the bitmap.
+   */
   name: string;
 
   /**
@@ -23,19 +29,29 @@ export type GraphicBitmap = {
    */
   mediaId: string;
 
-  /** Optional description or alt text for the bitmap. */
+  /**
+   * Optional description or alt text for the bitmap.
+   */
   desc?: string;
 
-  /** Visual styling properties (fill, line, effects, etc.). */
+  /**
+   * Visual styling properties (fill, line, effects, etc.).
+   */
   shape?: Shape;
 
-  /** Whether to lock the aspect ratio when resizing. */
+  /**
+   * Whether to lock the aspect ratio when resizing.
+   */
   noChangeAspect?: boolean;
 
-  /** 2D transformation (position, rotation, scale). */
+  /**
+   * 2D transformation (position, rotation, scale).
+   */
   xfrm?: Xfrm;
 
-  /** Optional text content overlaid on the bitmap. */
+  /**
+   * Optional text content overlaid on the bitmap.
+   */
   text?: TextBody;
 
   /**
@@ -46,9 +62,13 @@ export type GraphicBitmap = {
    */
   alpha?: Percentage;
 
-  /** Rectangle defining how the image should be stretched (relative coordinates). */
+  /**
+   * Rectangle defining how the image should be stretched (relative coordinates).
+   */
   stretchRect?: RelativeRect;
 
-  /** Rectangle defining the source crop area of the image (relative coordinates). */
+  /**
+   * Rectangle defining the source crop area of the image (relative coordinates).
+   */
   srcRect?: RelativeRect;
 };

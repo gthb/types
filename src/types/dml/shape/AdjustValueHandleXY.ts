@@ -11,27 +11,43 @@ import type { GeomGuideName } from './GeomGuideName.ts';
  * @group Drawings
  */
 export type AdjustValueHandleXY = {
-  /** Type discriminator for XY adjustment handles. */
+  /**
+   * Type discriminator for XY adjustment handles.
+   */
   type: 'xy';
 
-  /** Name of the guide that this handle adjusts for the X axis. */
+  /**
+   * Name of the guide that this handle adjusts for the X axis.
+   */
   gdRefX?: GeomGuideName;
 
-  /** Maximum X coordinate value allowed for this handle (as coordinate or reference to guide). */
+  /**
+   * Maximum X coordinate value allowed for this handle (as coordinate or reference to guide).
+   */
   maxX?: GeomGuideName | EmuValue;
 
-  /** Minimum X coordinate value allowed for this handle (as coordinate or reference to guide). */
+  /**
+   * Minimum X coordinate value allowed for this handle (as coordinate or reference to guide).
+   */
   minX?: GeomGuideName | EmuValue;
 
-  /** Name of the guide that this handle adjusts for the Y axis. */
+  /**
+   * Name of the guide that this handle adjusts for the Y axis.
+   */
   gdRefY?: GeomGuideName;
 
-  /** Maximum Y coordinate value allowed for this handle (as coordinate or reference to guide). */
+  /**
+   * Maximum Y coordinate value allowed for this handle (as coordinate or reference to guide).
+   */
   maxY?: GeomGuideName | EmuValue;
 
-  /** Minimum Y coordinate value allowed for this handle (as coordinate or reference to guide). */
+  /**
+   * Minimum Y coordinate value allowed for this handle (as coordinate or reference to guide).
+   */
   minY?: GeomGuideName | EmuValue;
 
-  /** Position of the adjustment handle in the shape's coordinate system. */
+  /**
+   * Position of the adjustment handle in the shape's coordinate system.
+   */
   pos: AdjustPoint;
 };

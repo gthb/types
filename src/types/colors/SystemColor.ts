@@ -8,7 +8,9 @@
  */
 export type SystemColor = {
   type: 'system';
-  /** System colour name. */
+  /**
+   * System colour name.
+   */
   value:
     'scrollBar' |
     'background' |

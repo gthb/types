@@ -12,19 +12,29 @@ import type { RectAlignment } from '../RectAlignment.ts';
  * @group Drawings
  */
 export type Tile = {
-  /** Additional horizontal offset after alignment, in EMUs. */
+  /**
+   * Additional horizontal offset after alignment, in EMUs.
+   */
   tx?: EmuValue;
 
-  /** Additional vertical offset after alignment, in EMUs. */
+  /**
+   * Additional vertical offset after alignment, in EMUs.
+   */
   ty?: EmuValue;
 
-  /** Horizontal scale factor to apply to the source image. */
+  /**
+   * Horizontal scale factor to apply to the source image.
+   */
   sx?: Percentage;
 
-  /** Vertical scale factor to apply to the source image. */
+  /**
+   * Vertical scale factor to apply to the source image.
+   */
   sy?: Percentage;
 
-  /** Direction(s) in which to flip the source image while tiling. */
+  /**
+   * Direction(s) in which to flip the source image while tiling.
+   */
   flip?: FlipAxis;
 
   /**

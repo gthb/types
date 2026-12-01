@@ -15,12 +15,20 @@ import type { PixelValue } from './PixelValue.ts';
  * @group Workbooks
  */
 export type GridSize = {
-  /** A 1-based inclusive start index. */
+  /**
+   * A 1-based inclusive start index.
+   */
   start: integer;
-  /** A 1-based inclusive end index. */
+  /**
+   * A 1-based inclusive end index.
+   */
   end: integer;
-  /** The size of the grid item in points (aka 72-dpi pixels). */
+  /**
+   * The size of the grid item in points (aka 72-dpi pixels).
+   */
   size?: PixelValue;
-  /** An index to a style in the workbook styles. */
+  /**
+   * An index to a style in the workbook styles.
+   */
   s?: integer;
 };

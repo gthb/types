@@ -6,10 +6,16 @@ import type { ThemeFontCollection } from './ThemeFontCollection.ts';
  * @group Themes
  */
 export type ThemeFontScheme = {
-  /** Name of the font scheme. */
+  /**
+   * Name of the font scheme.
+   */
   name: string;
-  /** Major theme font. */
+  /**
+   * Major theme font.
+   */
   major: ThemeFontCollection;
-  /** Minor theme font. */
+  /**
+   * Minor theme font.
+   */
   minor: ThemeFontCollection;
 };

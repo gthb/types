@@ -9,7 +9,9 @@ import type { GeomGuideName } from './GeomGuideName.ts';
  * @group Drawings
  */
 export type ConnectionPoint = {
-  /** The position of the connection point on the shape */
+  /**
+   * The position of the connection point on the shape
+   */
   pos: AdjustPoint;
 
   /**

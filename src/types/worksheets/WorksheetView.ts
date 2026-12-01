@@ -30,9 +30,13 @@ export type WorksheetView = {
    * worksheets may reference the same workbook view.
    */
   workbookView: integer;
-  /** Cell that is selected by default when the sheet is visible. */
+  /**
+   * Cell that is selected by default when the sheet is visible.
+   */
   activeCell?: CellId;
-  /** Ranges of cells that are selected by default when the sheet is visible. */
+  /**
+   * Ranges of cells that are selected by default when the sheet is visible.
+   */
   activeRanges?: CellRange[];
   /**
    * Identifies which range within {@link WorksheetView.activeRanges} holds the cursor. Zero-based
@@ -61,7 +65,9 @@ export type WorksheetView = {
    * layout has its own scale.
    */
   layoutScales?: WorksheetLayoutScales;
-  /** Indicates whether a hairline-grid should be drawn when displaying the worksheet. */
+  /**
+   * Indicates whether a hairline-grid should be drawn when displaying the worksheet.
+   */
   showGridLines?: boolean;
   /**
    * Frozen panes.

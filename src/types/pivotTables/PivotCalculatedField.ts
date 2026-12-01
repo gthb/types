@@ -5,8 +5,12 @@
  * @group PivotTables
  */
 export type PivotCalculatedField = {
-  /** The name of the calculated field. */
+  /**
+   * The name of the calculated field.
+   */
   name: string;
-  /** The formula expression that computes this field's values from other cache fields. */
+  /**
+   * The formula expression that computes this field's values from other cache fields.
+   */
   formula: string;
 };

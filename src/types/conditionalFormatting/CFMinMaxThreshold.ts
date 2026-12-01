@@ -4,6 +4,8 @@
  * @group ConditionalFormatting
  */
 export type CFMinMaxThreshold = {
-  /** Type discriminator. */
+  /**
+   * Type discriminator.
+   */
   type: 'min' | 'max';
 };

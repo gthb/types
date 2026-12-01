@@ -99,6 +99,8 @@ export type TextBody = {
    */
   inset?: InsetRect;
 
-  /** Array of paragraphs containing the text content. */
+  /**
+   * Array of paragraphs containing the text content.
+   */
   p: Paragraph[];
 };

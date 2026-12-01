@@ -12,7 +12,9 @@ import type { Tile } from './Tile.ts';
  * @group Drawings
  */
 export type BlipFill = {
-  /** Type discriminator for blip (image) fills. */
+  /**
+   * Type discriminator for blip (image) fills.
+   */
   type: 'blip';
 
   /**
@@ -35,7 +37,9 @@ export type BlipFill = {
    */
   dpi?: integer;
 
-  /** Whether the blip should rotate when the shape is rotated. */
+  /**
+   * Whether the blip should rotate when the shape is rotated.
+   */
   rotWithShape?: boolean;
 
   /**
@@ -48,6 +52,8 @@ export type BlipFill = {
    */
   stretchRect?: RelativeRect;
 
-  /** Tiling properties for repeating the image pattern across the fill area. */
+  /**
+   * Tiling properties for repeating the image pattern across the fill area.
+   */
   tile?: Tile;
 };

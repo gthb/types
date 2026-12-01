@@ -10,18 +10,28 @@ import type { XfrmGroup } from './XfrmGroup.ts';
  * @group Drawings
  */
 export type GraphicGroup = {
-  /** Type discriminator for group shapes. */
+  /**
+   * Type discriminator for group shapes.
+   */
   type: 'group';
 
-  /** Unique identifier for this group. */
+  /**
+   * Unique identifier for this group.
+   */
   id: string;
 
-  /** Display name of the group. */
+  /**
+   * Display name of the group.
+   */
   name: string;
 
-  /** Array of graphic objects contained within this group. */
+  /**
+   * Array of graphic objects contained within this group.
+   */
   content: Graphic[];
 
-  /** 2D transformation applied to the group (position, rotation, scale). */
+  /**
+   * 2D transformation applied to the group (position, rotation, scale).
+   */
   xfrm?: XfrmGroup;
 };

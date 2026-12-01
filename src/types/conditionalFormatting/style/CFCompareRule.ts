@@ -7,9 +7,13 @@ import type { CFStyleRuleBase } from './CFStyleRuleBase.ts';
  * @group ConditionalFormatting
  */
 export type CFCompareRule = CFStyleRuleBase & {
-  /** Type discriminator. */
+  /**
+   * Type discriminator.
+   */
   type: 'compare';
-  /** How the cell value is compared to `formulas`. */
+  /**
+   * How the cell value is compared to `formulas`.
+   */
   operator:
     'lessThan' |
     'lessThanOrEqual' |

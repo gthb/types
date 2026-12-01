@@ -9,15 +9,23 @@ import type { AdjustCoordinate } from './AdjustCoordinate.ts';
  * @group Drawings
  */
 export type ShapeRect = {
-  /** Top edge inset from shape bounds. */
+  /**
+   * Top edge inset from shape bounds.
+   */
   t: AdjustCoordinate;
 
-  /** Left edge inset from shape bounds. */
+  /**
+   * Left edge inset from shape bounds.
+   */
   l: AdjustCoordinate;
 
-  /** Bottom edge inset from shape bounds. */
+  /**
+   * Bottom edge inset from shape bounds.
+   */
   b: AdjustCoordinate;
 
-  /** Right edge inset from shape bounds. */
+  /**
+   * Right edge inset from shape bounds.
+   */
   r: AdjustCoordinate;
 };

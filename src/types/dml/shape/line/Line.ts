@@ -21,7 +21,9 @@ import type { LineStyle } from './LineStyle.ts';
  * @group Drawings
  */
 export type Line = {
-  /** Compound line type for creating multi-stroke effects. */
+  /**
+   * Compound line type for creating multi-stroke effects.
+   */
   cmpd?: LineCompoundType;
 
   /**
@@ -59,9 +61,13 @@ export type Line = {
    */
   style?: LineStyle | DashStop[];
 
-  /** Arrow or decoration at the start of the line. */
+  /**
+   * Arrow or decoration at the start of the line.
+   */
   head?: LineEnd;
 
-  /** Arrow or decoration type at the end of the line. */
+  /**
+   * Arrow or decoration type at the end of the line.
+   */
   tail?: LineEnd;
 };

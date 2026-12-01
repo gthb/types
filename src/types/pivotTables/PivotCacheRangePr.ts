@@ -24,13 +24,21 @@ export type PivotCacheRangePr = {
    * @default 'range'
    */
   groupBy?: PivotGroupBy;
-  /** Start value for numeric range grouping. */
+  /**
+   * Start value for numeric range grouping.
+   */
   startNum?: number;
-  /** End value for numeric range grouping. */
+  /**
+   * End value for numeric range grouping.
+   */
   endNum?: number;
-  /** Start date for date range grouping (ISO 8601 datetime string). */
+  /**
+   * Start date for date range grouping (ISO 8601 datetime string).
+   */
   startDate?: string;
-  /** End date for date range grouping (ISO 8601 datetime string). */
+  /**
+   * End date for date range grouping (ISO 8601 datetime string).
+   */
   endDate?: string;
   /**
    * The interval size for each group.

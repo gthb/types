@@ -55,12 +55,20 @@ export type PivotCacheSharedItemsMeta = {
    * @default true
    */
   containsNonDate?: boolean;
-  /** The minimum numeric value in the field. */
+  /**
+   * The minimum numeric value in the field.
+   */
   minValue?: number;
-  /** The maximum numeric value in the field. */
+  /**
+   * The maximum numeric value in the field.
+   */
   maxValue?: number;
-  /** The minimum date value in the field (ISO 8601 datetime string). */
+  /**
+   * The minimum date value in the field (ISO 8601 datetime string).
+   */
   minDate?: string;
-  /** The maximum date value in the field (ISO 8601 datetime string). */
+  /**
+   * The maximum date value in the field (ISO 8601 datetime string).
+   */
   maxDate?: string;
 };

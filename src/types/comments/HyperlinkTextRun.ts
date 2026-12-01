@@ -6,8 +6,12 @@ import type { TextRun } from './TextRun.ts';
  * @group Workbooks
  */
 export type HyperlinkTextRun = TextRun & {
-  /** Discriminator to identify this as a hyperlink text run. */
+  /**
+   * Discriminator to identify this as a hyperlink text run.
+   */
   type: 'hyperlink';
-  /** The URL that the hyperlink points to. */
+  /**
+   * The URL that the hyperlink points to.
+   */
   url: string;
 };

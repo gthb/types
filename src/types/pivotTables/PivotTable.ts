@@ -57,13 +57,21 @@ export type PivotTable = {
    * across different sheets.
    */
   name: string;
-  /** The name of the sheet where this pivot table's output is rendered. */
+  /**
+   * The name of the sheet where this pivot table's output is rendered.
+   */
   sheet: string;
-  /** The pivot cache that supplies source data for this pivot table. */
+  /**
+   * The pivot cache that supplies source data for this pivot table.
+   */
   cache: PivotCache;
-  /** The A1-style range reference covering the pivot table's output area. */
+  /**
+   * The A1-style range reference covering the pivot table's output area.
+   */
   ref: CellRange;
-  /** Position information for the pivot table's data within its output range. */
+  /**
+   * Position information for the pivot table's data within its output range.
+   */
   location: PivotTableLocation;
   /**
    * The pivot fields, paralleling the cache's {@link PivotCacheBase.fields | fields} array.
@@ -81,15 +89,25 @@ export type PivotTable = {
    * an index into {@link fields}, or `-2` for the "Values" virtual field.
    */
   colFieldIndices?: PivotFieldIndex[];
-  /** The data fields, defining the aggregated values displayed in the pivot table's data area. */
+  /**
+   * The data fields, defining the aggregated values displayed in the pivot table's data area.
+   */
   dataFields?: PivotDataField[];
-  /** The page (filter) fields, allowing the pivot table to be filtered by specific field values. */
+  /**
+   * The page (filter) fields, allowing the pivot table to be filtered by specific field values.
+   */
   pageFields?: PivotPageField[];
-  /** Layout items for the row area, describing each row header. */
+  /**
+   * Layout items for the row area, describing each row header.
+   */
   rowItems?: PivotRowColItem[];
-  /** Layout items for the column area, describing each column header. */
+  /**
+   * Layout items for the column area, describing each column header.
+   */
   colItems?: PivotRowColItem[];
-  /** Presentation style for the pivot table. */
+  /**
+   * Presentation style for the pivot table.
+   */
   style?: PivotTableStyle;
   /**
    * Custom formatting applied to specific regions of the pivot table. Each format carries its
@@ -100,7 +118,9 @@ export type PivotTable = {
   // conditionalFormats is omitted for now: the conditional formatting model is not finalized.
   // /** Conditional formatting rules applied to pivot table regions. */
   // conditionalFormats?: PivotConditionalFormat[];
-  /** Advanced filters applied to pivot fields. */
+  /**
+   * Advanced filters applied to pivot fields.
+   */
   filters?: PivotFilter[];
   /**
    * Calculated field definitions. Each entry defines a formula-based field that derives its values
@@ -244,9 +264,13 @@ export type PivotTable = {
    * localized equivalent).
    */
   dataCaption?: string;
-  /** Custom label for grand total rows/columns. */
+  /**
+   * Custom label for grand total rows/columns.
+   */
   grandTotalCaption?: string;
-  /** Text to display in place of error values. */
+  /**
+   * Text to display in place of error values.
+   */
   errorCaption?: string;
   /**
    * Whether error captions are shown (when true, cells with errors display {@link errorCaption}).
@@ -254,7 +278,9 @@ export type PivotTable = {
    * @default false
    */
   showError?: boolean;
-  /** Text to display in place of missing values. */
+  /**
+   * Text to display in place of missing values.
+   */
   missingCaption?: string;
   /**
    * Whether missing-value captions are shown.
@@ -262,9 +288,13 @@ export type PivotTable = {
    * @default true
    */
   showMissing?: boolean;
-  /** Caption for the row header area. */
+  /**
+   * Caption for the row header area.
+   */
   rowHeaderCaption?: string;
-  /** Caption for the column header area. */
+  /**
+   * Caption for the column header area.
+   */
   colHeaderCaption?: string;
 
   // --- Behavior ---
@@ -338,7 +368,9 @@ export type PivotTable = {
 
   // --- AutoFormat ---
 
-  /** Built-in auto-format ID. */
+  /**
+   * Built-in auto-format ID.
+   */
   autoFormatId?: integer;
   /**
    * Whether auto-formatting is applied.

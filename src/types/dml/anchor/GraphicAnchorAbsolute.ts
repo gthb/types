@@ -7,12 +7,18 @@ import type { Point } from '../Point.ts';
  * @group Drawings
  */
 export type GraphicAnchorAbsolute = {
-  /** Type discriminator for an absolute anchor. */
+  /**
+   * Type discriminator for an absolute anchor.
+   */
   type: 'absolute';
 
-  /** The absolute position of the graphic in EMUs. */
+  /**
+   * The absolute position of the graphic in EMUs.
+   */
   pos: Point;
 
-  /** The size of the graphic in EMUs. */
+  /**
+   * The size of the graphic in EMUs.
+   */
   ext: Extent;
 };

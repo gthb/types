@@ -7,9 +7,13 @@ import type { PivotCustomFilterCriterion } from './PivotCustomFilterCriterion.ts
  * @group PivotTables
  */
 export type PivotAutoFilterColumn = {
-  /** The 0-based column index within the auto-filter range. */
+  /**
+   * The 0-based column index within the auto-filter range.
+   */
   colId: integer;
-  /** Top-10 filter: show top/bottom N items by count, percent, or sum. */
+  /**
+   * Top-10 filter: show top/bottom N items by count, percent, or sum.
+   */
   top10?: {
     /**
      * Whether to show the top items (true) or bottom items (false).
@@ -23,12 +27,18 @@ export type PivotAutoFilterColumn = {
      * @default false
      */
     percent?: boolean;
-    /** The number of items (or percent) to show. */
+    /**
+     * The number of items (or percent) to show.
+     */
     val: number;
-    /** The actual cutoff value used for filtering. */
+    /**
+     * The actual cutoff value used for filtering.
+     */
     filterVal?: number;
   };
-  /** Custom filter criteria (up to two conditions with AND/OR logic). */
+  /**
+   * Custom filter criteria (up to two conditions with AND/OR logic).
+   */
   customFilters?: {
     /**
      * Whether the two filters are combined with AND (true) or OR (false).

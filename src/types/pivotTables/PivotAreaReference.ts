@@ -7,7 +7,9 @@ import type { PivotFieldIndex } from './PivotFieldIndex.ts';
  * @group PivotTables
  */
 export type PivotAreaReference = {
-  /** The field this reference applies to. See {@link PivotFieldIndex} for valid values. */
+  /**
+   * The field this reference applies to. See {@link PivotFieldIndex} for valid values.
+   */
   field?: PivotFieldIndex;
   /**
    * Whether this reference participates in the selection. When false, the reference
@@ -105,6 +107,8 @@ export type PivotAreaReference = {
    */
   varPSubtotal?: boolean;
 
-  /** Indices of the field items included in this reference. */
+  /**
+   * Indices of the field items included in this reference.
+   */
   itemIndices?: integer[];
 };
