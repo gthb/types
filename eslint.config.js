@@ -37,7 +37,6 @@ export default defineConfig([
     extends: [ tseslint.configs.disableTypeChecked ],
   },
   {
-    // Doc comments. These rules all pass on the current code.
     files: [ '**/*.ts' ],
     plugins: { jsdoc },
     settings: {
