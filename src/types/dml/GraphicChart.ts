@@ -22,7 +22,8 @@ export type GraphicChart = {
   name: string;
 
   /**
-   * The key of the chart in {@link Workbook.charts}.
+   * The key of the chart in {@link Workbook.charts}, or, for a chart that JSF can't express, the
+   * key of its kept part in {@link Workbook.images}.
    */
   chartId: string;
 

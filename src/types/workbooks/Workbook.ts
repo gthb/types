@@ -84,6 +84,11 @@ export type Workbook = {
    * The keys should be the file paths of the images used to refer to them, commonly these will be
    * the `mediaId` properties on drawing objects. The values should be data URI encoded binaries.
    *
+   * A chart that JSF can't express, such as a region map, may be kept here too, as its ChartEx part
+   * (MIME type `application/vnd.ms-office.chartex+xml`), keyed by the
+   * {@link GraphicChart.chartId} of the drawing that shows it. Such a chart has no entry in
+   * {@link Workbook.charts}.
+   *
    * The following is a table of formats you may be expected to encounter:
    *
    *  | Extension               | MIME type              | Common name
